@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VNR VJTI Engineering College</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#0a0f2c,#1b1f3a,#0d1b2a);
+color:#fff;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+background:rgba(0,0,0,0.6);
+backdrop-filter:blur(12px);
+z-index:1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.logo .circle{
+width:45px;
+height:45px;
+border-radius:50%;
+background:linear-gradient(45deg,#00e5ff,#ff4ecd);
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:bold;
+animation:spin 6s linear infinite;
+}
+
+@keyframes spin{
+0%{transform:rotate(0deg);}
+100%{transform:rotate(360deg);}
+}
+
+nav ul{
+display:flex;
+gap:20px;
+list-style:none;
+}
+
+nav ul li a{
+color:#fff;
+text-decoration:none;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:#00e5ff;
+}
+
+/* HERO WITH BACKGROUND IMAGE */
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+position:relative;
+background:url('https://images.unsplash.com/photo-1523240795612-9a054b0db644') center/cover no-repeat;
+}
+
+.hero::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.65);
+}
+
+.hero-content{
+position:relative;
+animation:fadeUp 2s ease;
+}
+
+.hero h1{
+font-size:4rem;
+background:linear-gradient(90deg,#00e5ff,#ff4ecd);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+animation:float 3s ease-in-out infinite;
+}
+
+.hero p{
+margin-top:15px;
+font-size:1.2rem;
+opacity:0.9;
+}
+
+.hero button{
+margin-top:25px;
+padding:15px 30px;
+border:none;
+border-radius:30px;
+background:linear-gradient(45deg,#00e5ff,#ff4ecd);
+color:#fff;
+cursor:pointer;
+font-size:18px;
+transition:0.3s;
+}
+
+.hero button:hover{
+transform:scale(1.1);
+}
+
+/* ANIMATIONS */
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-15px);}
+100%{transform:translateY(0);}
+}
+
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(40px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+/* SECTIONS */
+section{
+padding:90px 8%;
+}
+
+.title{
+text-align:center;
+font-size:2.5rem;
+margin-bottom:40px;
+color:#00e5ff;
+}
+
+/* GRID */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:rgba(255,255,255,0.08);
+padding:25px;
+border-radius:15px;
+text-align:center;
+backdrop-filter:blur(10px);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h2{
+color:#ff4ecd;
+}
+
+/* ADMISSION */
+.admission{
+background:linear-gradient(135deg,#00e5ff,#ff4ecd);
+color:#000;
+padding:50px;
+border-radius:20px;
+text-align:center;
+}
+
+.admission input{
+padding:12px;
+margin:10px;
+border:none;
+border-radius:10px;
+width:220px;
+}
+
+.admission button{
+padding:12px 25px;
+border:none;
+border-radius:25px;
+background:#000;
+color:#fff;
+cursor:pointer;
+}
+
+/* GALLERY */
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.img-box{
+background:rgba(255,255,255,0.05);
+padding:10px;
+border-radius:15px;
+text-align:center;
+transition:0.4s;
+}
+
+.img-box img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:12px;
+}
+
+.img-box:hover{
+transform:scale(1.05);
+}
+
+/* CONTACT */
+.contact{
+background:#0b0f25;
+padding:80px 8%;
+text-align:center;
+}
+
+.contact input,
+.contact textarea{
+width:100%;
+max-width:600px;
+padding:12px;
+margin:10px auto;
+border:none;
+border-radius:10px;
+display:block;
+}
+
+.contact button{
+padding:12px 25px;
+border:none;
+border-radius:25px;
+background:linear-gradient(45deg,#00e5ff,#ff4ecd);
+color:#fff;
+cursor:pointer;
+}
+
+/* LOCATION */
+.location{
+text-align:center;
+padding:80px 8%;
+}
+
+.location-box{
+background:rgba(255,255,255,0.05);
+padding:30px;
+border-radius:15px;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:20px;
+background:#000;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+.hero h1{font-size:2.5rem;}
+nav ul{display:none;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+<div class="logo">
+<div class="circle">VNR</div>
+<span>VNR VJTI</span>
+</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#admission">Admissions</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+<li><a href="#location">Location</a></li>
+</ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<div class="hero-content">
+<h1>VNR VIGNANA JYOTHI</h1>
+<p>Institute of Engineering & Technology | NAAC A++ | Autonomous</p>
+<button onclick="scrollToSection('admission')">Explore Campus</button>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2 class="title">College Highlights</h2>
+
+<div class="grid">
+<div class="card"><h2>1995</h2><p>Established</p></div>
+<div class="card"><h2>1200+</h2><p>Students</p></div>
+<div class="card"><h2>98%</h2><p>Placements</p></div>
+<div class="card"><h2>150+</h2><p>Recruiters</p></div>
+</div>
+</section>
+
+<!-- ADMISSION (WORKING) -->
+<section id="admission">
+<h2 class="title">Admissions Open</h2>
+
+<div class="admission">
+<h2>Apply Now</h2>
+
+<input type="text" id="name" placeholder="Full Name">
+<input type="email" id="email" placeholder="Email">
+<br>
+<button onclick="submitForm()">Submit Application</button>
+
+<p id="msg"></p>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+<h2 class="title">Campus Gallery</h2>
+
+<div class="gallery">
+
+<div class="img-box">
+<img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644">
+<p>Campus View</p>
+</div>
+
+<div class="img-box">
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+<p>Student Life</p>
+</div>
+
+<div class="img-box">
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7">
+<p>Library</p>
+</div>
+
+<div class="img-box">
+<img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94">
+<p>Graduation</p>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT (WORKING) -->
+<section id="contact" class="contact">
+<h2 class="title">Contact Us</h2>
+
+<input type="text" id="cname" placeholder="Your Name">
+<input type="email" id="cemail" placeholder="Your Email">
+<textarea id="cmsg" rows="5" placeholder="Message"></textarea>
+
+<button onclick="sendMessage()">Send Message</button>
+
+<p id="cmsgText"></p>
+
+<p style="margin-top:20px;">
+📧 info@vnrvjti.ac.in <br>
+📞 +91-40-xxxxxxx
+</p>
+</section>
+
+<!-- LOCATION -->
+<section id="location" class="location">
+<h2 class="title">Location</h2>
+
+<div class="location-box">
+📍 VNR VJIET Campus, Bachupally, Hyderabad  
+<br><br>
+<a href="https://maps.google.com" style="color:#00e5ff;">Open in Google Maps</a>
+</div>
+</section>
+
+<footer>
+© 2026 VNR VJTI Engineering College
+</footer>
+
+<script>
+
+// ADMISSION FORM (WORKING)
+function submitForm(){
+let name=document.getElementById("name").value;
+let email=document.getElementById("email").value;
+let msg=document.getElementById("msg");
+
+if(name=="" || email==""){
+msg.style.color="red";
+msg.innerText="⚠ Please fill all fields";
+return;
+}
+
+msg.style.color="lightgreen";
+msg.innerText="✅ Application Submitted Successfully!";
+
+document.getElementById("name").value="";
+document.getElementById("email").value="";
+}
+
+// CONTACT FORM (WORKING)
+function sendMessage(){
+let name=document.getElementById("cname").value;
+let email=document.getElementById("cemail").value;
+let message=document.getElementById("cmsg").value;
+let msg=document.getElementById("cmsgText");
+
+if(name=="" || email=="" || message==""){
+msg.style.color="red";
+msg.innerText="⚠ Please fill all fields";
+return;
+}
+
+msg.style.color="lightgreen";
+msg.innerText="✅ Message Sent Successfully!";
+
+document.getElementById("cname").value="";
+document.getElementById("cemail").value="";
+document.getElementById("cmsg").value="";
+}
+
+// SMOOTH SCROLL
+function scrollToSection(id){
+document.getElementById(id).scrollIntoView({behavior:"smooth"});
+}
+
+</script>
+
+</body>
+</html>

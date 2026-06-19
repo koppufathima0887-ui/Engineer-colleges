@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vignana Bharathi Institute of Technology</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(135deg,#87CEEB,#b8f7c5);
+    overflow-x:hidden;
+    color:#222;
+}
+
+/* Animated Background */
+.background{
+    position:fixed;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    z-index:-1;
+    overflow:hidden;
+}
+
+.cube{
+    position:absolute;
+    width:80px;
+    height:80px;
+    border:2px solid rgba(255,255,255,0.4);
+    transform-style:preserve-3d;
+    animation:rotate 15s linear infinite;
+}
+
+.cube:nth-child(1){top:10%;left:10%;}
+.cube:nth-child(2){top:60%;left:80%;width:120px;height:120px;}
+.cube:nth-child(3){top:75%;left:20%;width:60px;height:60px;}
+
+@keyframes rotate{
+    from{
+        transform:rotateX(0deg) rotateY(0deg);
+    }
+    to{
+        transform:rotateX(360deg) rotateY(360deg);
+    }
+}
+
+header{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(10px);
+    padding:15px 5%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:999;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo h2{
+    color:#005f99;
+}
+
+nav a{
+    text-decoration:none;
+    margin:0 12px;
+    color:#003d66;
+    font-weight:600;
+}
+
+nav a:hover{
+    color:#00a86b;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero-content{
+    max-width:900px;
+}
+
+.hero h1{
+    font-size:3.5rem;
+    color:#004d80;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:1.2rem;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 28px;
+    background:#00a86b;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:.4s;
+}
+
+.btn:hover{
+    background:#007a50;
+    transform:translateY(-3px);
+}
+
+section{
+    padding:80px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    color:#004d80;
+    font-size:2.3rem;
+}
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+.card{
+    background:rgba(255,255,255,0.85);
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 20px rgba(0,0,0,.1);
+}
+
+.branches{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.branch{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    transition:.4s;
+}
+
+.branch:hover{
+    transform:translateY(-8px);
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:.4s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+.forms{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+}
+
+form{
+    background:white;
+    padding:25px;
+    border-radius:20px;
+}
+
+form input,
+form textarea,
+form select{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:10px;
+}
+
+button{
+    width:100%;
+    border:none;
+    padding:12px;
+    background:#00a86b;
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#00895a;
+}
+
+.placement-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.place-card{
+    background:white;
+    padding:25px;
+    text-align:center;
+    border-radius:15px;
+}
+
+.contact-info{
+    text-align:center;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#004d80;
+    color:white;
+}
+
+@media(max-width:768px){
+    .about,
+    .forms{
+        grid-template-columns:1fr;
+    }
+
+    .hero h1{
+        font-size:2.3rem;
+    }
+
+    nav{
+        display:none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="background">
+    <div class="cube"></div>
+    <div class="cube"></div>
+    <div class="cube"></div>
+</div>
+
+<header>
+    <div class="logo">
+
+        <!-- SVG Logo -->
+        <svg width="60" height="60" viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="45" fill="#00a86b"/>
+            <path d="M25 65 L50 25 L75 65 Z" fill="#87CEEB"/>
+            <text x="50" y="85" text-anchor="middle" font-size="14" fill="white">VBIT</text>
+        </svg>
+
+        <h2>VBIT</h2>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#placements">Placements</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#admission">Admission</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Vignana Bharathi Institute of Technology</h1>
+        <p>
+            Empowering Future Engineers Through Innovation, Excellence,
+            Research and Industry-Oriented Education.
+        </p>
+        <a href="#admission" class="btn">Apply Now</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About VBIT</h2>
+
+    <div class="about">
+        <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=1200"
+             alt="College Campus">
+
+        <div class="card">
+            <h3>Welcome to VBIT</h3>
+            <br>
+            <p>
+                Vignana Bharathi Institute of Technology is committed to
+                providing quality education, modern infrastructure, advanced
+                laboratories, experienced faculty and excellent placement
+                opportunities. The institution nurtures innovation,
+                entrepreneurship and technical excellence.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Departments</h2>
+
+    <div class="branches">
+        <div class="branch">Computer Science Engineering</div>
+        <div class="branch">Artificial Intelligence & ML</div>
+        <div class="branch">Data Science</div>
+        <div class="branch">Electronics & Communication</div>
+        <div class="branch">Electrical Engineering</div>
+        <div class="branch">Mechanical Engineering</div>
+    </div>
+</section>
+
+<section id="placements">
+    <h2 class="section-title">Placements</h2>
+
+    <div class="placement-box">
+
+        <div class="place-card">
+            <h3>95% Placement Rate</h3>
+            <p>Consistent placement performance every year.</p>
+        </div>
+
+        <div class="place-card">
+            <h3>Top Recruiters</h3>
+            <p>TCS, Infosys, Wipro, Accenture, Cognizant, Capgemini.</p>
+        </div>
+
+        <div class="place-card">
+            <h3>Highest Package</h3>
+            <p>Excellent opportunities through campus recruitment drives.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="gallery">
+    <h2 class="section-title">Campus Gallery</h2>
+
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=1200">
+        <img src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?w=1200">
+        <img src="https://images.unsplash.com/photo-1564981797816-1043664bf78d?w=1200">
+        <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=1200">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=1200">
+    </div>
+</section>
+
+<section id="admission">
+    <h2 class="section-title">Admission & Contact</h2>
+
+    <div class="forms">
+
+        <form id="admissionForm">
+            <h3>Admission Form</h3>
+
+            <input type="text" placeholder="Student Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <input type="tel" placeholder="Mobile Number" required>
+
+            <select required>
+                <option value="">Select Department</option>
+                <option>CSE</option>
+                <option>AIML</option>
+                <option>DS</option>
+                <option>ECE</option>
+                <option>EEE</option>
+                <option>MECH</option>
+            </select>
+
+            <button type="submit">Submit Application</button>
+        </form>
+
+        <form id="contactForm">
+            <h3>Contact Us</h3>
+
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Email" required>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+
+    </div>
+</section>
+
+<section id="contact">
+    <div class="contact-info">
+        <h2>Contact Information</h2>
+        <br>
+
+        <p><strong>Address:</strong> Vignana Bharathi Institute of Technology, Hyderabad, Telangana, India.</p>
+
+        <p><strong>Email:</strong> info@vbit.edu.in</p>
+
+        <p><strong>Phone:</strong> +91 98765 43210</p>
+
+        <br>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 Vignana Bharathi Institute of Technology | All Rights Reserved
+</footer>
+
+<script>
+document.getElementById("admissionForm")
+.addEventListener("submit", function(e){
+    e.preventDefault();
+    alert("Application Submitted Successfully!");
+    this.reset();
+});
+
+document.getElementById("contactForm")
+.addEventListener("submit", function(e){
+    e.preventDefault();
+    alert("Message Sent Successfully!");
+    this.reset();
+});
+</script>
+
+</body>
+</html>

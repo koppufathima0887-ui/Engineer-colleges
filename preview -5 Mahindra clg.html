@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mahindra University</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f5f5;
+overflow-x:hidden;
+}
+
+/* Navbar */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:#003366;
+padding:15px 50px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+}
+
+nav h2{
+color:#FFD700;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#FFD700;
+}
+
+/* Hero */
+
+.hero{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1600');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.hero-content{
+animation:float 4s ease-in-out infinite;
+}
+
+.hero h1{
+font-size:60px;
+color:#FFD700;
+}
+
+.hero p{
+font-size:22px;
+margin-top:15px;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 25px;
+background:#FFD700;
+color:#003366;
+font-weight:bold;
+text-decoration:none;
+border-radius:30px;
+}
+
+@keyframes float{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-20px);}
+}
+
+/* Sections */
+
+section{
+padding:90px 10%;
+}
+
+h2{
+text-align:center;
+color:#003366;
+margin-bottom:30px;
+font-size:40px;
+}
+
+/* About */
+
+.about{
+display:flex;
+flex-wrap:wrap;
+gap:30px;
+align-items:center;
+}
+
+.about img{
+width:500px;
+max-width:100%;
+border-radius:15px;
+}
+
+.about-text{
+flex:1;
+font-size:18px;
+line-height:1.8;
+}
+
+/* Cards */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+color:#003366;
+margin-bottom:10px;
+}
+
+/* Gallery */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:15px;
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* Contact */
+
+form{
+max-width:600px;
+margin:auto;
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+input,textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+button{
+background:#FFD700;
+color:#003366;
+border:none;
+padding:12px 25px;
+cursor:pointer;
+font-weight:bold;
+border-radius:30px;
+}
+
+#success{
+display:none;
+margin-top:15px;
+color:green;
+font-weight:bold;
+}
+
+footer{
+background:#003366;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<h2>Mahindra University</h2>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#admission">Admissions</a></li>
+<li><a href="#placements">Placements</a></li>
+<li><a href="#branches">Branches</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero" id="home">
+<div class="hero-content">
+<h1>Welcome to Mahindra University</h1>
+<p>Innovation • Excellence • Leadership</p>
+<a href="#admission" class="btn">Apply Now</a>
+</div>
+</section>
+
+<section id="about">
+<h2>About Us</h2>
+
+<div class="about">
+<img src="https://images.unsplash.com/photo-1562774053-701939374585?w=1200">
+
+<div class="about-text">
+<p>
+Mahindra University is a premier engineering institution focused on
+innovation, research, entrepreneurship, and academic excellence.
+Students gain world-class education through advanced laboratories,
+industry partnerships, and experienced faculty.
+</p>
+</div>
+</div>
+</section>
+
+<section id="admission">
+<h2>Admissions</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>B.Tech Programs</h3>
+<p>CSE, AI, Data Science, ECE, Mechanical and Civil Engineering.</p>
+</div>
+
+<div class="card">
+<h3>Eligibility</h3>
+<p>Based on JEE Main / State Entrance Exam scores.</p>
+</div>
+
+<div class="card">
+<h3>Scholarships</h3>
+<p>Merit and Need-Based Scholarships available.</p>
+</div>
+
+</div>
+</section>
+
+<section id="placements">
+<h2>Placements</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Highest Package</h3>
+<p>₹38 LPA</p>
+</div>
+
+<div class="card">
+<h3>Average Package</h3>
+<p>₹8.5 LPA</p>
+</div>
+
+<div class="card">
+<h3>Top Recruiters</h3>
+<p>TCS, Infosys, Microsoft, Amazon, Deloitte</p>
+</div>
+
+</div>
+</section>
+
+<section id="branches">
+<h2>Branches</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Computer Science</h3>
+</div>
+
+<div class="card">
+<h3>Artificial Intelligence</h3>
+</div>
+
+<div class="card">
+<h3>Electronics & Communication</h3>
+</div>
+
+<div class="card">
+<h3>Mechanical Engineering</h3>
+</div>
+
+<div class="card">
+<h3>Civil Engineering</h3>
+</div>
+
+<div class="card">
+<h3>Data Science</h3>
+</div>
+
+</div>
+</section>
+
+<section id="gallery">
+<h2>Campus Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=1200">
+
+<img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=1200">
+
+<img src="https://images.unsplash.com/photo-1564981797816-1043664bf78d?w=1200">
+
+<img src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?w=1200">
+
+<img src="https://images.unsplash.com/photo-1519452575417-564c1401ecc0?w=1200">
+
+<img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=1200">
+
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+
+<form id="contactForm">
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea rows="5" placeholder="Your Message" required></textarea>
+
+<button type="submit">Send Message</button>
+
+<div id="success">
+Message Sent Successfully!
+</div>
+
+</form>
+</section>
+
+<footer>
+<p>
+Mahindra University | Hyderabad, Telangana, India
+</p>
+</footer>
+
+<script>
+
+document.getElementById("contactForm")
+.addEventListener("submit",function(e){
+
+e.preventDefault();
+
+document.getElementById("success").style.display="block";
+
+this.reset();
+
+});
+
+</script>
+
+</body>
+</html>

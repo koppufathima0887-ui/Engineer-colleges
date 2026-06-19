@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mother Teresa Institute of Science and Technology</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#fffde7;
+color:#333;
+overflow-x:hidden;
+}
+
+/* Header */
+header{
+position:fixed;
+top:0;
+width:100%;
+background: rgba(255,255,255,0.95);
+backdrop-filter: blur(10px);
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding:15px 8%;
+box-shadow:0 2px 15px rgba(0,0,0,0.1);
+z-index:1000;
+}
+
+.logo{
+display: flex;
+align-items: center;
+gap:10px;
+font-size:22px;
+font-weight:700;
+color:#ff9800;
+}
+
+.logo svg{
+width:50px;
+height:50px;
+}
+
+nav a{
+text-decoration: none;
+margin-left:20px;
+font-weight:500;
+color:#333;
+transition:.3s;
+}
+
+nav a:hover{
+color:#ff9800;
+}
+
+/* Hero */
+.hero{
+height:100vh;
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+background: linear-gradient(135deg,#fff9c4,#fff59d);
+padding:20px;
+}
+
+.hero-content{
+animation: fadeIn 1.5s ease;
+}
+
+.hero h1{
+font-size:55px;
+color:#ff9800;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+max-width:800px;
+margin:auto;
+}
+
+.btn{
+display :inline-block;
+margin-top:25px;
+padding:14px 35px;
+background:#ff9800;
+color :white;
+text-decoration :none;
+border-radius:30px;
+transition:.4s;
+}
+
+.btn :hover{
+transform : translateY(-5px);
+}
+
+/* Sections */
+section{
+padding:100px 10%;
+}
+
+.section-title{
+text-align: center;
+font-size:40px;
+color:#ff9800;
+margin-bottom:50px;
+}
+
+/* About */
+.about{
+display: flex;
+flex-wrap :wrap;
+align-items: center;
+gap:40px;
+}
+
+.about img{
+width:500px;
+max-width:100%;
+border-radius:20px;
+box-shadow:0 10px 20px rgba(0,0,0,.15);
+}
+
+.about-text{
+flex:1;
+}
+
+/* Branches */
+.branch-grid{
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background: white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.4s;
+}
+
+.card: hover{
+transform : translateY(-10px);
+}
+
+/* Admission Form */
+form{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+input, textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:10px;
+}
+
+button{
+background:#ff9800;
+color: white;
+padding:12px 30px;
+border: none;
+border-radius:25px;
+cursor: pointer;
+}
+
+/* Placement */
+.stats{
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+gap:20px;
+}
+
+.stat{
+background: white;
+padding:30px;
+text-align: center;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+/* Gallery */
+.gallery{
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:220px;
+object-fit: cover;
+border-radius:15px;
+transition:.4s;
+}
+
+.gallery img: hover{
+transform: scale(1.05);
+}
+
+/* Contact */
+.contact-box{
+display: grid;
+grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+footer{
+background:#ffeb3b;
+text-align :center;
+padding:20px;
+font-weight:600;
+}
+
+/* Animation */
+@keyframes fadeIn{
+from{
+opacity:0;
+transform: translateY(40px);
+}
+to{
+opacity:1;
+transform : translateY(0);
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">
+
+<svg viewBox="0 0 100 100">
+<circle cx="50" cy="50" r="45" fill="#ff9800"/>
+<text x="50%" y="58%" text-anchor="middle"
+fill="white" font-size="32" font-weight="bold">MT</text>
+</svg>
+
+<span>MTIST</span>
+</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#branches">Branches</a>
+<a href="#admission">Admissions</a>
+<a href="#placements">Placements</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<!-- Home -->
+<section class="hero" id="home">
+<div class="hero-content">
+<h1>Mother Teresa Institute of Science and Technology</h1>
+<p>
+Empowering Future Engineers Through Innovation,
+Excellence and Industry-Oriented Education.
+</p>
+<a href="#admission" class="btn">Apply Now</a>
+</div>
+</section>
+
+<!-- About -->
+<section id="about">
+<h2 class="section-title">About Us</h2>
+
+<div class="about">
+
+<img src="https://images.unsplash.com/photo-1562774053-701939374585?w=1000" alt="College">
+
+<div class="about-text">
+<h3>Leading Engineering Education</h3>
+<br>
+<p>
+Mother Teresa Institute of Science and Technology, Hyderabad,
+provides quality education, advanced laboratories,
+experienced faculty and excellent placement opportunities.
+The institution focuses on academic excellence, innovation,
+research and holistic student development.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- Branches -->
+<section id="branches">
+<h2 class="section-title">Branches</h2>
+
+<div class="branch-grid">
+
+<div class="card">
+<h3>Computer Science Engineering</h3>
+<p>AI, ML, Software Development & Data Science.</p>
+</div>
+
+<div class="card">
+<h3>Electronics & Communication</h3>
+<p>Communication Systems and Embedded Technology.</p>
+</div>
+
+<div class="card">
+<h3>Electrical Engineering</h3>
+<p>Power Systems and Renewable Energy.</p>
+</div>
+
+<div class="card">
+<h3>Mechanical Engineering</h3>
+<p>Manufacturing and Industrial Automation.</p>
+</div>
+
+<div class="card">
+<h3>Civil Engineering</h3>
+<p>Construction and Infrastructure Development.</p>
+</div>
+
+<div class="card">
+<h3>Artificial Intelligence</h3>
+<p>Machine Learning and Intelligent Systems.</p>
+</div>
+
+</div>
+</section>
+
+<!-- Admission -->
+<section id="admission">
+<h2 class="section-title">Admission Form</h2>
+
+<form onsubmit ="submitAdmission(event)">
+<input type="text" placeholder="Student Name" required>
+<input type="email" placeholder="Email Address" required>
+<input type="tel" placeholder="Mobile Number" required>
+<input type="text" placeholder="Course Interested" required>
+<textarea rows="4" placeholder="Additional Information"></textarea>
+<button type="submit">Submit Application</button>
+</form>
+
+</section>
+
+<!-- Placements -->
+<section id="placements">
+<h2 class="section-title">Placements</h2>
+
+<div class="stats">
+
+<div class="stat">
+<h2>95%</h2>
+<p>Placement Rate</p>
+</div>
+
+<div class="stat">
+<h2>450+</h2>
+<p>Offers Every Year</p>
+</div>
+
+<div class="stat">
+<h2>120+</h2>
+<p>Recruiting Companies</p>
+</div>
+
+<div class="stat">
+<h2>?12 LPA</h2>
+<p>Highest Package</p>
+</div>
+
+</div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery">
+<h2 class="section-title">Campus Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1562774053-701939374585?w=1000">
+<img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=1000">
+<img src="https://images.unsplash.com/photo-1576495199011-eb94736d05d6?w=1000">
+<img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=1000">
+<img src="https://images.unsplash.com/photo-1607237138185-eedd9c632b0b?w=1000">
+
+</div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+<h2 class="section-title">Contact Us</h2>
+
+<div class="contact-box">
+
+<div>
+<h3>Institute Address</h3>
+<br>
+<p>
+Mother Teresa Institute of Science and Technology<br>
+Hyderabad, Telangana, India
+</p>
+
+<br>
+
+<p>
+?? admissions@mtist.edu.in
+</p>
+
+<p>
+?? +91 98765 43210
+</p>
+</div>
+
+<form onsubmit="submitContact(event)">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea rows="5" placeholder="Message"></textarea>
+<button type="submit">Send Message</button>
+</form>
+
+</div>
+</section>
+
+<footer>
+© 2026 Mother Teresa Institute of Science and Technology, Hyderabad
+</footer>
+
+<script>
+function submitAdmission(e){
+e.preventDefault();
+alert("Admission Application Submitted Successfully!");
+}
+
+function submitContact(e){
+e.preventDefault();
+alert("Message Sent Successfully!");
+}
+
+/* Scroll Animation */
+const sections=document.querySelectorAll("section");
+
+window.addEventListener("scroll",()=>{
+sections.forEach(sec=>{
+const top=window.scrollY;
+const offset=sec.offsetTop-500;
+
+if(top>offset){
+sec.style.opacity="1";
+sec.style.transform="translateY(0)";
+}
+});
+});
+
+sections.forEach(sec=>{
+sec.style.opacity="0";
+sec.style.transform="translateY(50px)";
+sec.style.transition="1s";
+});
+</script>
+
+</body>
+</html>

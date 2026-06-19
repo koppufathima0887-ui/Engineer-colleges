@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vasavi College of Engineering</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f7f2ff;
+color:#333;
+}
+
+/* Header */
+header{
+background:linear-gradient(135deg,#8e44ad,#c39bd3);
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+color:white;
+font-size:24px;
+font-weight:700;
+}
+
+.logo-circle{
+width:50px;
+height:50px;
+border-radius:50%;
+background:white;
+color:#8e44ad;
+display:flex;
+justify-content:center;
+align-items:center;
+font-weight:bold;
+font-size:22px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+font-weight:600;
+transition:.3s;
+}
+
+nav a:hover{
+color:#ffeaa7;
+}
+
+/* Hero */
+.hero{
+height:90vh;
+background:linear-gradient(rgba(142,68,173,.7),
+rgba(142,68,173,.7)),
+url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1400&q=80');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero-content{
+animation:fadeUp 2s;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:25px;
+}
+
+.btn{
+background:white;
+color:#8e44ad;
+padding:12px 30px;
+border-radius:30px;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+background:#f1e3ff;
+}
+
+/* Sections */
+section{
+padding:70px 8%;
+}
+
+.title{
+text-align:center;
+font-size:38px;
+color:#8e44ad;
+margin-bottom:40px;
+}
+
+/* About */
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Branches */
+.branch-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,0.08);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+/* Placements */
+.placement{
+background:white;
+border-radius:20px;
+padding:30px;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* Gallery */
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:15px;
+}
+
+/* Contact */
+.contact-form{
+max-width:600px;
+margin:auto;
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+.contact-form input,
+.contact-form textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+.contact-form button{
+width:100%;
+padding:12px;
+border:none;
+background:#8e44ad;
+color:white;
+font-size:16px;
+border-radius:8px;
+cursor:pointer;
+}
+
+#msg{
+margin-top:15px;
+font-weight:bold;
+color:green;
+text-align:center;
+}
+
+.location{
+background:white;
+padding:25px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* Footer */
+footer{
+background:#8e44ad;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@media(max-width:768px){
+.about{
+grid-template-columns:1fr;
+}
+.hero h1{
+font-size:35px;
+}
+nav ul{
+gap:12px;
+font-size:14px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">
+<div class="logo-circle">VC</div>
+Vasavi College
+</div>
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#branches">Branches</a></li>
+<li><a href="#placements">Placements</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div class="hero-content">
+<h1>Vasavi College of Engineering</h1>
+<p>Excellence in Engineering Education & Innovation</p>
+<a href="#about" class="btn">Explore Campus</a>
+</div>
+</section>
+
+<section id="about">
+<h2 class="title">About Us</h2>
+
+<div class="about">
+
+<img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1000&q=80">
+
+<div>
+<h3>Welcome to Vasavi College</h3>
+<br>
+<p>
+Vasavi College of Engineering is one of the leading engineering institutions,
+known for quality education, innovation, placements and industry exposure.
+The college offers modern infrastructure, highly qualified faculty and
+excellent career opportunities.
+</p>
+</div>
+
+</div>
+</section>
+
+<section id="branches">
+<h2 class="title">Branches</h2>
+
+<div class="branch-grid">
+
+<div class="card">
+<h3>CSE</h3>
+<p>Computer Science Engineering</p>
+</div>
+
+<div class="card">
+<h3>ECE</h3>
+<p>Electronics & Communication</p>
+</div>
+
+<div class="card">
+<h3>EEE</h3>
+<p>Electrical Engineering</p>
+</div>
+
+<div class="card">
+<h3>IT</h3>
+<p>Information Technology</p>
+</div>
+
+<div class="card">
+<h3>MECH</h3>
+<p>Mechanical Engineering</p>
+</div>
+
+<div class="card">
+<h3>CIVIL</h3>
+<p>Civil Engineering</p>
+</div>
+
+</div>
+</section>
+
+<section id="placements">
+<h2 class="title">Placements</h2>
+
+<div class="placement">
+<h3>Excellent Placement Opportunities</h3>
+<br>
+<p>
+Top companies visit the campus every year offering internships and
+placements with competitive salary packages.
+</p>
+<br>
+<h2>95% Placement Support</h2>
+</div>
+</section>
+
+<section id="gallery">
+<h2 class="title">Campus Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1000&q=80">
+
+<img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1000&q=80">
+
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=80">
+
+</div>
+</section>
+
+<section>
+<h2 class="title">Location</h2>
+
+<div class="location">
+<h3>Vasavi College of Engineering</h3>
+<p>
+Ibrahimbagh, Hyderabad, Telangana, India
+</p>
+<p>
+Near Mehdipatnam, Hyderabad
+</p>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="title">Send Message</h2>
+
+<div class="contact-form">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea rows="5" placeholder="Your Message"></textarea>
+
+<button onclick="sendMessage()">Send Message</button>
+
+<div id="msg"></div>
+
+</div>
+</section>
+
+<footer>
+© 2026 Vasavi College of Engineering | Purple & Lavender Theme
+</footer>
+
+<script>
+function sendMessage(){
+document.getElementById("msg").innerHTML =
+"✅ Message Sent Successfully!";
+}
+</script>
+
+</body>
+</html>

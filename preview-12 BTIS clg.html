@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BITS Pilani Hyderabad Campus</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#fff9d6;
+overflow-x:hidden;
+}
+
+/* HEADER */
+
+header{
+position:fixed;
+width:100%;
+top:0;
+left:0;
+background:rgba(255,255,255,0.95);
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+z-index:1000;
+box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+.logo{
+font-size:30px;
+font-weight:700;
+color:#ff1493;
+}
+
+nav a{
+text-decoration:none;
+margin-left:20px;
+font-weight:600;
+color:#444;
+transition:.3s;
+}
+
+nav a:hover{
+color:#ff1493;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(135deg,#fff176,#ffd1dc);
+padding:20px;
+}
+
+.hero-content h1{
+font-size:65px;
+margin-bottom:20px;
+color:#ff1493;
+text-shadow:
+0 0 10px #fff,
+0 0 20px #ff69b4,
+0 0 30px #ff1493,
+0 0 40px #ff1493;
+animation:shine 2s infinite alternate;
+}
+
+@keyframes shine{
+from{
+text-shadow:
+0 0 10px #fff,
+0 0 20px #ff69b4,
+0 0 30px #ff69b4;
+}
+to{
+text-shadow:
+0 0 20px #fff,
+0 0 40px #ff1493,
+0 0 60px #ff1493;
+}
+}
+
+.hero-content p{
+font-size:22px;
+margin-bottom:25px;
+color:#444;
+}
+
+.btn{
+display:inline-block;
+padding:14px 35px;
+background:#ff1493;
+color:white;
+border-radius:30px;
+text-decoration:none;
+font-weight:600;
+transition:.4s;
+}
+
+.btn:hover{
+background:#ff69b4;
+transform:translateY(-5px);
+}
+
+/* SECTIONS */
+
+section{
+padding:100px 10%;
+}
+
+.section-title{
+text-align:center;
+font-size:42px;
+margin-bottom:40px;
+color:#ff1493;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.about p{
+font-size:18px;
+line-height:1.8;
+text-align:center;
+}
+
+/* ACADEMICS */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.grid .card{
+text-align:center;
+}
+
+.grid h3{
+color:#ff1493;
+margin-bottom:10px;
+}
+
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:20px;
+transition:.5s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* CONTACT */
+
+.contact-box{
+background:white;
+padding:35px;
+border-radius:20px;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+.contact-box p{
+margin:15px 0;
+font-size:18px;
+}
+
+/* FOOTER */
+
+footer{
+background:#ff1493;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+/* ANIMATION */
+
+.fade{
+animation:fadeUp 1.2s ease;
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+font-size:40px;
+}
+
+nav{
+display:none;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">BITS Hyderabad</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#academics">Academics</a>
+<a href="#placements">Placements</a>
+<a href="#gallery">Gallery</a>
+<a href="#admissions">Admissions</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+<div class="hero-content fade">
+<h1>BITS Pilani Hyderabad Campus</h1>
+<p>Excellence in Engineering, Innovation and Research</p>
+<a href="#about" class="btn">Explore Campus</a>
+</div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about" class="about">
+<h2 class="section-title">About Us</h2>
+
+<div class="card fade">
+<img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=960&q=80">
+
+<p>
+BITS Pilani Hyderabad Campus is one of India's premier engineering institutions,
+known for academic excellence, innovation, entrepreneurship and world-class
+research facilities. The campus offers a vibrant learning environment with
+state-of-the-art infrastructure and global opportunities.
+</p>
+</div>
+</section>
+
+<!-- ACADEMICS -->
+
+<section id="academics">
+<h2 class="section-title">Academics</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Computer Science</h3>
+<p>AI, ML, Data Science and Software Development.</p>
+</div>
+
+<div class="card">
+<h3>Electronics</h3>
+<p>VLSI, Embedded Systems and Communication.</p>
+</div>
+
+<div class="card">
+<h3>Mechanical</h3>
+<p>Advanced Manufacturing and Design Engineering.</p>
+</div>
+
+<div class="card">
+<h3>Civil</h3>
+<p>Smart Infrastructure and Sustainable Development.</p>
+</div>
+
+</div>
+</section>
+
+<!-- PLACEMENTS -->
+
+<section id="placements">
+<h2 class="section-title">Placements</h2>
+
+<div class="card fade">
+<p style="font-size:18px;line-height:1.8;">
+Students are recruited by leading companies including
+Google, Microsoft, Amazon, Adobe, Oracle, Deloitte,
+Goldman Sachs and many more. The campus has a strong
+placement record with excellent salary packages and internship opportunities.
+</p>
+</div>
+</section>
+
+<!-- GALLERY -->
+
+<section id="gallery">
+<h2 class="section-title">Campus Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1200&q=80">
+
+<img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1200&q=80">
+
+</div>
+</section>
+
+<!-- ADMISSIONS -->
+
+<section id="admissions">
+<h2 class="section-title">Admissions</h2>
+
+<div class="card fade">
+<p style="font-size:18px;line-height:1.8;">
+Admissions are based on BITSAT scores. Students from across India
+join BITS Pilani Hyderabad Campus for undergraduate, postgraduate
+and doctoral programs. Visit the official admission portal for latest updates.
+</p>
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+<h2 class="section-title">Contact Us</h2>
+
+<div class="contact-box">
+
+<p><strong>Email:</strong> admissions@hyderabad.bits-pilani.ac.in</p>
+
+<p><strong>Phone:</strong> +91 40 6630 3999</p>
+
+<p><strong>Campus:</strong> BITS Pilani, Hyderabad Campus</p>
+
+<p><strong>Address:</strong> Jawahar Nagar, Shameerpet Mandal, Medchal District, Hyderabad, Telangana 500078, India</p>
+
+</div>
+</section>
+
+<footer>
+© 2026 BITS Pilani Hyderabad Campus | Designed with Yellow & Pink Theme
+</footer>
+
+</body>
+</html>

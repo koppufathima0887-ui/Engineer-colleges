@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Indian Institute of Technology Hyderabad</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f8fbff;
+    color:#333;
+}
+
+/* Header */
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+    background:rgba(0,51,102,0.95);
+    backdrop-filter:blur(10px);
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:700;
+}
+
+.logo span{
+    color:#ff9800;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#ff9800;
+}
+
+/* Hero */
+
+.hero{
+    height:100vh;
+    background:linear-gradient(rgba(0,51,102,.75),
+    rgba(0,51,102,.75)),
+    url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1600&q=80');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content{
+    animation:fadeUp 1.5s ease;
+}
+
+.hero h1{
+    font-size:60px;
+}
+
+.hero p{
+    font-size:20px;
+    margin:20px 0;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 35px;
+    background:#ff9800;
+    color:white;
+    text-decoration:none;
+    border-radius:40px;
+    transition:.4s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+    background:#ffb74d;
+}
+
+/* Sections */
+
+section{
+    padding:90px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:40px;
+    color:#003366;
+    margin-bottom:50px;
+}
+
+/* About */
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+.about-text p{
+    line-height:1.8;
+}
+
+/* Gallery */
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:.5s;
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.05);
+}
+
+/* Admission */
+
+.admission{
+    background:white;
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+    text-align:center;
+}
+
+.admission h3{
+    color:#003366;
+    margin-bottom:20px;
+}
+
+/* Contact */
+
+.contact{
+    background:#003366;
+    color:white;
+    text-align:center;
+}
+
+.contact h2{
+    margin-bottom:20px;
+}
+
+.contact p{
+    margin:12px 0;
+}
+
+footer{
+    background:#001f3f;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@media(max-width:768px){
+
+.about{
+    grid-template-columns:1fr;
+}
+
+.hero h1{
+    font-size:38px;
+}
+
+nav ul{
+    display:none;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<div class="logo">IIT<span>H</span></div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#admission">Admission</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+</header>
+
+<!-- Hero Section -->
+
+<section class="hero">
+
+<div class="hero-content">
+<h1>Indian Institute of Technology Hyderabad</h1>
+<p>Innovation • Research • Excellence</p>
+<a href="#about" class="btn">Explore Campus</a>
+</div>
+
+</section>
+
+<!-- About -->
+
+<section id="about">
+
+<h2 class="section-title">About IITH</h2>
+
+<div class="about">
+
+<img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1200&q=80" alt="Campus">
+
+<div class="about-text">
+
+<p>
+Indian Institute of Technology Hyderabad (IITH) is one of India's
+premier institutes established in 2008. The institute is known for
+its cutting-edge research, modern infrastructure, world-class faculty,
+and innovative academic programs. IITH consistently ranks among the
+top engineering institutions in India.
+</p>
+
+<br>
+
+<p>
+The institute offers undergraduate, postgraduate, and doctoral
+programs across engineering, science, design, and interdisciplinary
+fields.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Gallery -->
+
+<section id="gallery">
+
+<h2 class="section-title">Campus Gallery</h2>
+
+<div class="gallery-grid">
+
+
+<img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1200&q=80" alt="Campus 2">
+
+<img src="https://images.unsplash.com/photo-1541829070764-84a7d30dd3f3?auto=format&fit=crop&w=1200&q=80" alt="Campus 3">
+
+</div>
+
+</section>
+
+<!-- Admission -->
+
+<section id="admission">
+
+<h2 class="section-title">Admissions</h2>
+
+<div class="admission">
+
+<h3>Join IIT Hyderabad</h3>
+
+<p>
+Admissions to B.Tech programs are through JEE Advanced.
+M.Tech admissions are through GATE and Ph.D admissions are based
+on institute criteria and interviews.
+</p>
+
+<br>
+
+<a href="#" class="btn">Apply Now</a>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact" class="contact">
+
+<h2>Contact Information</h2>
+
+<p><strong>Email:</strong> academics.office@iith.ac.in</p>
+
+<p><strong>Location:</strong> Kandi, Sangareddy District, Telangana - 502285, India</p>
+
+<p><strong>Website:</strong> www.iith.ac.in</p>
+
+</section>
+
+<footer>
+© 2026 Indian Institute of Technology Hyderabad | Designed with Excellence
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KLH Hyderabad Campus</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4fff4;
+color:#333;
+}
+
+header{
+background:linear-gradient(135deg,#b8f5b8,#e7ffe7);
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+font-size:24px;
+font-weight:bold;
+color:#0b7a0b;
+}
+
+nav a{
+text-decoration:none;
+margin:0 15px;
+color:#0b7a0b;
+font-weight:600;
+transition:.3s;
+}
+
+nav a:hover{
+color:#000;
+}
+
+.hero{
+height:90vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:linear-gradient(rgba(255,255,255,.7),rgba(255,255,255,.7)),
+url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1400&q=80');
+background-size:cover;
+background-position:center;
+}
+
+.hero-content{
+animation:fadeIn 2s;
+}
+
+.hero h1{
+font-size:55px;
+color:#0b7a0b;
+}
+
+.hero p{
+margin:20px 0;
+font-size:20px;
+}
+
+.btn{
+padding:12px 30px;
+background:#0b7a0b;
+color:white;
+border:none;
+border-radius:30px;
+cursor:pointer;
+text-decoration:none;
+}
+
+section{
+padding:70px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:38px;
+color:#0b7a0b;
+margin-bottom:40px;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:20px;
+box-shadow:0 10px 20px rgba(0,0,0,0.15);
+}
+
+.branches{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:15px;
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+.form-box{
+max-width:700px;
+margin:auto;
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+input,textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+button{
+background:#0b7a0b;
+color:white;
+padding:12px 25px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+.placement{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+footer{
+background:#0b7a0b;
+color:white;
+padding:30px;
+text-align:center;
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@media(max-width:768px){
+.about{
+grid-template-columns:1fr;
+}
+.hero h1{
+font-size:38px;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+
+<div class="logo">
+
+<svg width="50" height="50" viewBox="0 0 100 100">
+<circle cx="50" cy="50" r="45" fill="#0b7a0b"/>
+<text x="50" y="60" text-anchor="middle"
+font-size="30" fill="white">KLH</text>
+</svg>
+
+KLH Hyderabad
+</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#branches">Branches</a>
+<a href="#admission">Admission</a>
+<a href="#gallery">Gallery</a>
+<a href="#placements">Placements</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+<div class="hero-content">
+<h1>KLH Hyderabad Campus</h1>
+<p>Empowering Innovation, Excellence & Future Leaders</p>
+<a href="#admission" class="btn">Apply Now</a>
+</div>
+</section>
+
+<section id="about">
+<h2 class="section-title">About KLH Hyderabad</h2>
+
+<div class="about">
+
+<img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=900&q=80">
+
+<div>
+<h3>Leading Engineering Education</h3>
+<p>
+KLH Hyderabad Campus provides world-class education,
+modern laboratories, experienced faculty and industry
+oriented learning. Students gain practical skills,
+research opportunities and placement support.
+</p>
+</div>
+
+</div>
+</section>
+
+<section id="branches">
+<h2 class="section-title">Branches</h2>
+
+<div class="branches">
+
+<div class="card">
+<h3>CSE</h3>
+<p>Computer Science Engineering</p>
+</div>
+
+<div class="card">
+<h3>AI & DS</h3>
+<p>Artificial Intelligence & Data Science</p>
+</div>
+
+<div class="card">
+<h3>ECE</h3>
+<p>Electronics & Communication</p>
+</div>
+
+<div class="card">
+<h3>EEE</h3>
+<p>Electrical Engineering</p>
+</div>
+
+<div class="card">
+<h3>Mechanical</h3>
+<p>Mechanical Engineering</p>
+</div>
+
+<div class="card">
+<h3>Civil</h3>
+<p>Civil Engineering</p>
+</div>
+
+</div>
+</section>
+
+<section id="admission">
+<h2 class="section-title">Admission Form</h2>
+
+<div class="form-box">
+<form id="admissionForm">
+
+<input type="text" placeholder="Student Name" required>
+
+<input type="email" placeholder="Email" required>
+
+<input type="tel" placeholder="Mobile Number" required>
+
+<input type="text" placeholder="Course Interested" required>
+
+<button type="submit">Submit Application</button>
+
+</form>
+
+<p id="applicationMsg"></p>
+
+</div>
+</section>
+
+<section id="gallery">
+<h2 class="section-title">Campus Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+<img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846">
+<img src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a">
+<img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b">
+
+</div>
+</section>
+
+<section id="placements">
+<h2 class="section-title">Placements</h2>
+
+<div class="placement">
+
+<div class="card">
+<h3>95% Placement Rate</h3>
+</div>
+
+<div class="card">
+<h3>Top Recruiters</h3>
+<p>TCS, Infosys, Wipro, Accenture</p>
+</div>
+
+<div class="card">
+<h3>Highest Package</h3>
+<p>₹25 LPA+</p>
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Contact Us</h2>
+
+<div class="form-box">
+
+<form id="contactForm">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea rows="5" placeholder="Message" required></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+<p id="messageStatus"></p>
+
+<br>
+
+<h3>Campus Address</h3>
+
+<p>
+KLH Hyderabad Campus,<br>
+Aziz Nagar, Near Himayat Sagar,<br>
+Hyderabad, Telangana, India
+</p>
+
+<br>
+
+<p>Email: admissions@klh.edu.in</p>
+
+</div>
+</section>
+
+<footer>
+© 2026 KLH Hyderabad Campus. All Rights Reserved.
+</footer>
+
+<script>
+
+document.getElementById("contactForm")
+.addEventListener("submit",function(e){
+
+e.preventDefault();
+
+document.getElementById("messageStatus")
+.innerHTML="✅ Message Sent Successfully!";
+
+this.reset();
+
+});
+
+document.getElementById("admissionForm")
+.addEventListener("submit",function(e){
+
+e.preventDefault();
+
+document.getElementById("applicationMsg")
+.innerHTML="✅ Application Submitted Successfully!";
+
+this.reset();
+
+});
+
+</script>
+
+</body>
+</html>

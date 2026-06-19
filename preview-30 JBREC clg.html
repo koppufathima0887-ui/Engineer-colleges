@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JBREC College Website</title>
+
+<style>
+/* ===== GLOBAL ===== */
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial;}
+body{
+    background:linear-gradient(rgba(255,192,203,0.85),rgba(255,165,0,0.85)),
+    url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1');
+    background-size:cover;
+    background-attachment:fixed;
+    overflow-x:hidden;
+}
+
+/* Floating animation bubbles */
+.bubble{
+    position:absolute;
+    width:20px;height:20px;
+    background:white;
+    border-radius:50%;
+    opacity:0.3;
+    animation:float 8s infinite;
+}
+@keyframes float{
+    0%{transform:translateY(0)}
+    100%{transform:translateY(-1000px);opacity:0}
+}
+
+/* NAV */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:rgba(255,105,180,0.8);
+    position:sticky;
+    top:0;
+    z-index:1000;
+    backdrop-filter:blur(10px);
+}
+nav ul{
+    display:flex;
+    gap:20px;
+    list-style:none;
+}
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+/* SECTIONS */
+section{
+    padding:60px;
+    text-align:center;
+}
+
+/* HERO */
+.hero{
+    height:90vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    color:white;
+    text-shadow:2px 2px 5px black;
+}
+.hero h1{
+    font-size:50px;
+    animation:pop 2s infinite alternate;
+}
+@keyframes pop{
+    from{transform:scale(1)}
+    to{transform:scale(1.05)}
+}
+
+/* 3D CARD */
+.card3d{
+    width:300px;
+    height:200px;
+    margin:auto;
+    transform-style:preserve-3d;
+    animation:rotate 6s infinite linear;
+}
+@keyframes rotate{
+    from{transform:rotateY(0deg)}
+    to{transform:rotateY(360deg)}
+}
+
+/* FORM */
+form{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    width:300px;
+    margin:auto;
+}
+input,textarea{
+    width:100%;
+    margin:10px 0;
+    padding:10px;
+}
+button{
+    background:orange;
+    border:none;
+    padding:10px;
+    color:white;
+    cursor:pointer;
+}
+
+/* GALLERY */
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:10px;
+}
+.gallery img{
+    width:100%;
+    border-radius:10px;
+    transition:0.3s;
+}
+.gallery img:hover{
+    transform:scale(1.1);
+}
+
+/* POPUP */
+.popup{
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    background:white;
+    padding:20px;
+    display:none;
+    border-radius:10px;
+    box-shadow:0 0 10px black;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- FLOATING BUBBLES -->
+<script>
+for(let i=0;i<20;i++){
+let b=document.createElement("div");
+b.className="bubble";
+b.style.left=Math.random()*100+"%";
+b.style.animationDuration=(5+Math.random()*10)+"s";
+document.body.appendChild(b);
+}
+</script>
+
+<!-- NAV -->
+<nav>
+<div>
+<svg width="40" height="40" viewBox="0 0 100 100">
+<circle cx="50" cy="50" r="45" fill="white"/>
+<text x="50" y="55" text-anchor="middle" font-size="20" fill="orange">JBR</text>
+</svg>
+</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#branches">Branches</a></li>
+<li><a href="#admission">Admission</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#placements">Placements</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+<h1>Joginpally B R Engineering College</h1>
+<p>Interactive & Modern Campus Experience</p>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About College</h2>
+<div style="display:flex;gap:20px;align-items:center;justify-content:center;flex-wrap:wrap;">
+<img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644" width="300">
+<p style="max-width:400px;">
+JBREC is a top engineering college offering quality education,
+modern labs, and excellent placements.
+</p>
+</div>
+</section>
+
+<!-- BRANCHES -->
+<section id="branches">
+<h2>Branches</h2>
+<div class="card3d">
+<div style="background:white;padding:20px;border-radius:10px;">
+CSE <br> ECE <br> MECH <br> CIVIL
+</div>
+</div>
+</section>
+
+<!-- ADMISSION -->
+<section id="admission">
+<h2>Admission Form</h2>
+
+<form onsubmit="sendMessage(event)">
+<input id="name" placeholder="Name" required>
+<input id="email" placeholder="Email" required>
+<input id="phone" placeholder="Phone" required>
+<textarea id="msg" placeholder="Message"></textarea>
+<button type="submit">Send Message</button>
+</form>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+<h2>Campus Gallery</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1562774053-701939374585">
+
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+
+</div>
+</section>
+
+<!-- PLACEMENTS -->
+<section id="placements">
+<h2>Placements</h2>
+<p>Top companies like TCS, Infosys, Wipro, Amazon hire our students.</p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: jbrecollege@gmail.com</p>
+<p>Location: Hyderabad, Telangana</p>
+
+<a href="https://wa.me/919876543210" target="_blank">
+<button>Chat on WhatsApp</button>
+</a>
+</section>
+
+<!-- POPUP -->
+<div class="popup" id="popup">
+Message Sent Successfully!
+</div>
+
+<script>
+function sendMessage(e){
+e.preventDefault();
+
+let name=document.getElementById("name").value;
+let email=document.getElementById("email").value;
+let phone=document.getElementById("phone").value;
+let msg=document.getElementById("msg").value;
+
+/* WhatsApp message */
+let url="https://wa.me/919876543210?text="
++"Name:"+name+"%0AEmail:"+email+"%0APhone:"+phone+"%0AMsg:"+msg;
+
+window.open(url,"_blank");
+
+/* Email */
+window.location.href=`mailto:jbrecollege@gmail.com?subject=Admission Inquiry&body=${msg}`;
+
+/* popup */
+document.getElementById("popup").style.display="block";
+setTimeout(()=>{
+document.getElementById("popup").style.display="none";
+},3000);
+}
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+r

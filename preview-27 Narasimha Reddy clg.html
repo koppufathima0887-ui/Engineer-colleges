@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Narasimha Reddy Engineering College</title>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#fff9c4,#f3e5f5);
+overflow-x:hidden;
+}
+
+/* Animated Background */
+
+body::before{
+content:'';
+position:fixed;
+width:200%;
+height:200%;
+background:
+radial-gradient(circle,#fff176 3%,transparent 4%),
+radial-gradient(circle,#ce93d8 3%,transparent 4%);
+background-size:120px 120px;
+animation:bgmove 25s linear infinite;
+z-index:-1;
+opacity:.3;
+}
+
+@keyframes bgmove{
+from{transform:translate(0,0);}
+to{transform:translate(-300px,-300px);}
+}
+
+/* Navbar */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+background:#6a1b9a;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+color:white;
+font-size:22px;
+font-weight:bold;
+}
+
+.logo svg{
+width:50px;
+height:50px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#ffeb3b;
+}
+
+/* Hero */
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-content{
+max-width:900px;
+animation:float 5s infinite ease-in-out;
+}
+
+.hero h1{
+font-size:60px;
+color:#6a1b9a;
+}
+
+.hero p{
+font-size:22px;
+margin:20px 0;
+}
+
+.btn{
+padding:15px 35px;
+background:#6a1b9a;
+color:white;
+border:none;
+border-radius:50px;
+cursor:pointer;
+text-decoration:none;
+font-size:18px;
+transition:.4s;
+}
+
+.btn:hover{
+background:#ffeb3b;
+color:black;
+transform:scale(1.1);
+}
+
+@keyframes float{
+50%{transform:translateY(-15px);}
+}
+
+/* Sections */
+
+section{
+padding:80px 8%;
+}
+
+.title{
+text-align:center;
+font-size:40px;
+color:#6a1b9a;
+margin-bottom:40px;
+}
+
+/* About */
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:20px;
+box-shadow:0 20px 40px rgba(0,0,0,.2);
+transition:.5s;
+}
+
+.about img:hover{
+transform:rotateY(10deg) scale(1.05);
+}
+
+.about-text{
+font-size:18px;
+line-height:1.8;
+}
+
+/* Cards */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,.15);
+transition:.5s;
+position:relative;
+overflow:hidden;
+}
+
+.card::before{
+content:'';
+position:absolute;
+width:200%;
+height:200%;
+background:linear-gradient(
+45deg,
+transparent,
+rgba(255,255,255,.8),
+transparent);
+top:-50%;
+left:-50%;
+transform:rotate(45deg);
+animation:shine 4s infinite;
+}
+
+@keyframes shine{
+0%{left:-150%;}
+100%{left:150%;}
+}
+
+.card:hover{
+transform:translateY(-15px) rotateX(8deg);
+}
+
+.card i{
+font-size:50px;
+color:#6a1b9a;
+margin-bottom:15px;
+}
+
+/* Gallery */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:15px;
+transition:.5s;
+}
+
+.gallery img:hover{
+transform:scale(1.08);
+}
+
+/* Forms */
+
+form{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+input,textarea,select{
+width:100%;
+padding:15px;
+margin:10px 0;
+border:2px solid #ddd;
+border-radius:10px;
+outline:none;
+}
+
+textarea{
+height:120px;
+resize:none;
+}
+
+.submit-btn{
+background:#6a1b9a;
+color:white;
+padding:15px;
+border:none;
+width:100%;
+font-size:18px;
+border-radius:10px;
+cursor:pointer;
+}
+
+.submit-btn:hover{
+background:#ffeb3b;
+color:black;
+}
+
+/* Contact */
+
+.contact-box{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+}
+
+.contact-info{
+background:white;
+padding:30px;
+border-radius:20px;
+}
+
+.contact-info h3{
+margin-bottom:15px;
+color:#6a1b9a;
+}
+
+.contact-info p{
+margin:12px 0;
+}
+
+/* Footer */
+
+footer{
+background:#6a1b9a;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* Popup */
+
+.popup{
+position:fixed;
+top:30px;
+right:30px;
+background:#4caf50;
+color:white;
+padding:15px 25px;
+border-radius:10px;
+display:none;
+z-index:9999;
+font-weight:bold;
+animation:slide .5s;
+}
+
+@keyframes slide{
+from{
+transform:translateX(100%);
+}
+to{
+transform:translateX(0);
+}
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+font-size:35px;
+padding:15px;
+border-radius:50%;
+text-decoration:none;
+z-index:999;
+}
+
+.email{
+position:fixed;
+bottom:90px;
+right:20px;
+background:#6a1b9a;
+color:white;
+font-size:30px;
+padding:15px;
+border-radius:50%;
+text-decoration:none;
+z-index:999;
+}
+
+@media(max-width:768px){
+.about,
+.contact-box{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:40px;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="popup" id="popup">
+Message Sent Successfully!
+</div>
+
+<nav>
+
+<div class="logo">
+
+<svg viewBox="0 0 100 100">
+<circle cx="50" cy="50" r="45" fill="#ffeb3b"/>
+<path d="M50 20 L80 40 L80 70 L50 85 L20 70 L20 40 Z"
+fill="#6a1b9a"/>
+</svg>
+
+NREC
+</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#branches">Branches</a></li>
+<li><a href="#admission">Admission</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#placements">Placements</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+<h1>Narasimha Reddy Engineering College</h1>
+<p>Empowering Future Engineers with Innovation and Excellence</p>
+<a href="#admission" class="btn">Apply Now</a>
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">About College</h2>
+
+<div class="about">
+
+<img src="https://images.unsplash.com/photo-1562774053-701939374585?w=1200" alt="College">
+
+<div class="about-text">
+Narasimha Reddy Engineering College provides quality education,
+modern laboratories, industry-oriented training, and excellent
+placement opportunities. The college focuses on innovation,
+leadership, and practical learning.
+</div>
+
+</div>
+
+</section>
+
+<section id="branches">
+
+<h2 class="title">Branches</h2>
+
+<div class="grid">
+
+<div class="card">
+<i class="fas fa-laptop-code"></i>
+<h3>CSE</h3>
+</div>
+
+<div class="card">
+<i class="fas fa-microchip"></i>
+<h3>ECE</h3>
+</div>
+
+<div class="card">
+<i class="fas fa-bolt"></i>
+<h3>EEE</h3>
+</div>
+
+<div class="card">
+<i class="fas fa-cogs"></i>
+<h3>Mechanical</h3>
+</div>
+
+<div class="card">
+<i class="fas fa-building"></i>
+<h3>Civil</h3>
+</div>
+
+<div class="card">
+<i class="fas fa-robot"></i>
+<h3>AI & DS</h3>
+</div>
+
+</div>
+
+</section>
+
+<section id="admission">
+
+<h2 class="title">Admission Form</h2>
+
+<form id="admissionForm">
+
+<input type="text" placeholder="Student Name" required>
+
+<input type="email" placeholder="Email" required>
+
+<input type="tel" placeholder="Mobile Number" required>
+
+<select required>
+<option>Select Branch</option>
+<option>CSE</option>
+<option>ECE</option>
+<option>EEE</option>
+<option>Mechanical</option>
+<option>Civil</option>
+<option>AI & DS</option>
+</select>
+
+<textarea placeholder="Application Details"></textarea>
+
+<button class="submit-btn">Submit Application</button>
+
+</form>
+
+</section>
+
+<section id="gallery">
+
+<h2 class="title">Campus Gallery</h2>
+
+<div class="gallery">
+
+
+<img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=1200">
+<img src="https://images.unsplash.com/photo-1562774053-701939374585?w=1200">
+<img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=1200">
+
+</div>
+
+</section>
+
+<section id="placements">
+
+<h2 class="title">Placements</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>95% Placement Rate</h3>
+</div>
+
+<div class="card">
+<h3>500+ Recruiters</h3>
+</div>
+
+<div class="card">
+<h3>12 LPA Highest Package</h3>
+</div>
+
+<div class="card">
+<h3>Industry Training Programs</h3>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Contact Us</h2>
+
+<div class="contact-box">
+
+<div class="contact-info">
+
+<h3>College Address</h3>
+
+<p>Hyderabad, Telangana, India</p>
+
+<p>Email: info@nrec.edu.in</p>
+
+<p>Phone: +91 9876543210</p>
+
+</div>
+
+<form id="contactForm">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea placeholder="Your Message" required></textarea>
+
+<button class="submit-btn">
+Send Message
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Narasimha Reddy Engineering College. All Rights Reserved.
+</footer>
+
+<a href="mailto:info@nrec.edu.in" class="email">
+<i class="fas fa-envelope"></i>
+</a>
+
+<a href="https://wa.me/919876543210" class="whatsapp">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+
+function showPopup(message){
+
+let popup=document.getElementById("popup");
+
+popup.innerHTML=message;
+popup.style.display="block";
+
+setTimeout(()=>{
+popup.style.display="none";
+},3000);
+
+}
+
+document.getElementById("contactForm")
+.addEventListener("submit",function(e){
+
+e.preventDefault();
+
+showPopup("Message Sent Successfully!");
+
+this.reset();
+
+});
+
+document.getElementById("admissionForm")
+.addEventListener("submit",function(e){
+
+e.preventDefault();
+
+showPopup("Application Submitted Successfully!");
+
+this.reset();
+
+});
+
+</script>
+
+</body>
+</html>

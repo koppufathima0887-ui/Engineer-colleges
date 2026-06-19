@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CVR College of Engineering</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f8fbff;
+color:#333;
+overflow-x:hidden;
+}
+
+/* Header */
+
+header{
+background:linear-gradient(135deg,#a8edea,#fed6e3,#d4fc79);
+background-size:400% 400%;
+animation:gradientMove 8s infinite;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+@keyframes gradientMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.logo img{
+width:65px;
+height:65px;
+border-radius:50%;
+background:white;
+padding:5px;
+}
+
+.logo h2{
+color:#003366;
+}
+
+nav a{
+text-decoration:none;
+margin:0 12px;
+font-weight:600;
+color:#003366;
+transition:.3s;
+}
+
+nav a:hover{
+color:#ff4081;
+}
+
+/* Hero */
+
+.hero{
+min-height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:50px;
+background:linear-gradient(rgba(255,255,255,.7),rgba(255,255,255,.7)),
+url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+}
+
+.hero-content h1{
+font-size:60px;
+color:#003366;
+margin-bottom:15px;
+}
+
+.hero-content p{
+font-size:20px;
+margin-bottom:25px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 35px;
+background:#ff4081;
+color:white;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+transition:.4s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 20px rgba(255,64,129,.4);
+}
+
+/* Sections */
+
+section{
+padding:80px 10%;
+}
+
+.title{
+text-align:center;
+font-size:38px;
+color:#003366;
+margin-bottom:40px;
+position:relative;
+}
+
+.title::after{
+content:'';
+width:100px;
+height:4px;
+background:#ff4081;
+display:block;
+margin:10px auto;
+border-radius:10px;
+}
+
+/* About */
+
+.about{
+display:grid;
+grid-template-columns:1fr;
+gap:20px;
+text-align:center;
+line-height:1.9;
+font-size:18px;
+}
+
+/* Branches */
+
+.branch-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.branch{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+transition:.4s;
+}
+
+.branch:hover{
+transform:translateY(-10px);
+}
+
+.branch h3{
+color:#003366;
+margin-bottom:10px;
+}
+
+/* Gallery */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:15px;
+transition:.5s;
+box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* Admission */
+
+.admission-box{
+background:linear-gradient(135deg,#d4fc79,#96e6ff);
+padding:40px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+
+.admission-box h3{
+font-size:30px;
+margin-bottom:15px;
+color:#003366;
+}
+
+/* Location */
+
+.location{
+background:#ffffff;
+padding:40px;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+text-align:center;
+line-height:2;
+}
+
+/* Contact */
+
+.contact{
+background:linear-gradient(135deg,#a1c4fd,#c2e9fb);
+padding:40px;
+border-radius:20px;
+text-align:center;
+}
+
+.contact p{
+font-size:18px;
+margin:10px 0;
+}
+
+footer{
+background:#003366;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* Shine Effect */
+
+.shine{
+position:relative;
+overflow:hidden;
+}
+
+.shine::before{
+content:'';
+position:absolute;
+top:0;
+left:-100%;
+width:100%;
+height:100%;
+background:linear-gradient(
+90deg,
+transparent,
+rgba(255,255,255,0.5),
+transparent
+);
+animation:shine 4s infinite;
+}
+
+@keyframes shine{
+100%{
+left:100%;
+}
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+font-size:40px;
+}
+
+nav{
+display:none;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<header>
+
+<div class="logo">
+<h2>CVR College of Engineering</h2>
+</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#branches">Branches</a>
+<a href="#gallery">Gallery</a>
+<a href="#admission">Admissions</a>
+<a href="#location">Location</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<div class="hero-content">
+<h1>CVR College of Engineering</h1>
+<p>Excellence in Engineering Education, Innovation & Research</p>
+<a href="#admission" class="btn">Apply Now</a>
+</div>
+
+</section>
+
+<!-- About -->
+
+<section id="about">
+
+<h2 class="title">About CVR College</h2>
+
+<div class="about">
+<p>
+CVR College of Engineering is one of the leading engineering institutions in Telangana.
+The college is committed to providing quality education, advanced research opportunities,
+industry collaboration, and excellent placement support. The campus offers modern
+infrastructure, highly qualified faculty, laboratories, innovation centers, and student clubs.
+</p>
+</div>
+
+</section>
+
+<!-- Branches -->
+
+<section id="branches">
+
+<h2 class="title">Engineering Branches</h2>
+
+<div class="branch-grid">
+
+<div class="branch shine">
+<h3>Computer Science Engineering</h3>
+<p>Artificial Intelligence, Software Development, Data Science.</p>
+</div>
+
+<div class="branch shine">
+<h3>Information Technology</h3>
+<p>Modern Computing, Networking and Web Technologies.</p>
+</div>
+
+<div class="branch shine">
+<h3>Electronics & Communication</h3>
+<p>Communication Systems, VLSI and Embedded Systems.</p>
+</div>
+
+<div class="branch shine">
+<h3>Electrical & Electronics</h3>
+<p>Power Systems, Automation and Smart Grid Technologies.</p>
+</div>
+
+<div class="branch shine">
+<h3>Mechanical Engineering</h3>
+<p>Design, Manufacturing and Industrial Engineering.</p>
+</div>
+
+<div class="branch shine">
+<h3>Civil Engineering</h3>
+<p>Construction, Structural and Environmental Engineering.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Gallery -->
+
+<section id="gallery">
+
+<h2 class="title">Campus Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=900&q=80">
+
+<img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=900&q=80">
+
+<img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80">
+
+<img src="https://images.unsplash.com/photo-1519452575417-564c1401ecc0?auto=format&fit=crop&w=900&q=80">
+
+<img src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&w=900&q=80">
+
+<img src="https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?auto=format&fit=crop&w=900&q=80">
+
+</div>
+
+</section>
+
+<!-- Admission -->
+
+<section id="admission">
+
+<h2 class="title">Admissions</h2>
+
+<div class="admission-box shine">
+
+<h3>Admissions Open 2026</h3>
+
+<p><b>Email:</b> admissions@cvr.ac.in</p>
+
+<p><b>Phone:</b> +91 8414 661601</p>
+
+<p>
+Join one of the top engineering colleges and build your future with
+quality education, placements, innovation and research opportunities.
+</p>
+
+<br>
+
+<a href="#" class="btn">Apply for Admission</a>
+
+</div>
+
+</section>
+
+<!-- Location -->
+
+<section id="location">
+
+<h2 class="title">Campus Location</h2>
+
+<div class="location">
+
+<h3>CVR College of Engineering</h3>
+
+<p>
+Vastunagar, Mangalpalli (V), Ibrahimpatnam (M),
+Ranga Reddy District,
+Telangana - 501510, India
+</p>
+
+<p>
+?? Landmark: Near Ibrahimpatnam, Hyderabad
+</p>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact">
+
+<h2 class="title">Contact Us</h2>
+
+<div class="contact">
+
+<p>?? Phone: +91 8414 661601</p>
+
+<p>?? Email: principal@cvr.ac.in</p>
+
+<p>?? Website: www.cvr.ac.in</p>
+
+<p>?? CVR College of Engineering, Telangana, India</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 CVR College of Engineering. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>

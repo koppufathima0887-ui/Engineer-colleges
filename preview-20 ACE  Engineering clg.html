@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ACE Engineering College Hyderabad</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#fff8f0,#ffe7cc,#ffd6a5);
+color:#333;
+}
+
+/* HEADER */
+
+header{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(255,255,255,0.95);
+backdrop-filter:blur(10px);
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 50px;
+box-shadow:0 3px 10px rgba(0,0,0,.1);
+z-index:1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+font-size:22px;
+font-weight:700;
+color:#ff6f00;
+}
+
+.logo svg{
+width:50px;
+height:50px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+text-decoration:none;
+color:#333;
+font-weight:600;
+transition:.3s;
+}
+
+nav a:hover{
+color:#ff6f00;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+background:linear-gradient(rgba(255,255,255,.5),rgba(255,255,255,.5)),
+url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+}
+
+.hero-content{
+animation:fadeUp 1.5s ease;
+}
+
+.hero h1{
+font-size:55px;
+color:#ff6f00;
+}
+
+.hero p{
+font-size:20px;
+margin:20px 0;
+}
+
+.btn{
+padding:12px 30px;
+background:#ff6f00;
+color:white;
+border:none;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+transition:.4s;
+}
+
+.btn:hover{
+background:#e65100;
+transform:scale(1.05);
+}
+
+/* SECTION */
+
+section{
+padding:100px 10%;
+}
+
+.section-title{
+text-align:center;
+font-size:38px;
+margin-bottom:50px;
+color:#ff6f00;
+}
+
+/* ABOUT */
+
+.about{
+display:flex;
+flex-wrap:wrap;
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:500px;
+max-width:100%;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.about-text{
+flex:1;
+}
+
+/* BRANCHES */
+
+.branch-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.branch{
+background:white;
+padding:25px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.4s;
+}
+
+.branch:hover{
+transform:translateY(-10px);
+}
+
+/* PLACEMENTS */
+
+.placements{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.place-card{
+background:white;
+padding:25px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.place-card h3{
+color:#ff6f00;
+}
+
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:15px;
+transition:.5s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* FORMS */
+
+.form-box{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+max-width:700px;
+margin:auto;
+}
+
+input,textarea{
+width:100%;
+padding:14px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:10px;
+}
+
+button{
+background:#ff6f00;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:30px;
+cursor:pointer;
+font-weight:bold;
+}
+
+button:hover{
+background:#e65100;
+}
+
+/* CONTACT */
+
+.contact-details{
+text-align:center;
+margin-bottom:30px;
+line-height:2;
+}
+
+/* FOOTER */
+
+footer{
+background:#ff6f00;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+/* ANIMATION */
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.fade{
+animation:fadeUp 1.2s ease;
+}
+
+@media(max-width:768px){
+
+header{
+padding:15px;
+flex-direction:column;
+}
+
+.hero h1{
+font-size:36px;
+}
+
+.about{
+flex-direction:column;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<header>
+
+<div class="logo">
+
+<svg viewBox="0 0 100 100">
+<circle cx="50" cy="50" r="45" fill="#ff6f00"/>
+<text x="50%" y="58%" text-anchor="middle"
+fill="white" font-size="35" font-weight="bold">
+ACE
+</text>
+</svg>
+
+ACE Engineering College
+
+</div>
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#branches">Branches</a></li>
+<li><a href="#placements">Placements</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#admission">Admission</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+</header>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+<h1>ACE Engineering College</h1>
+<p>Hyderabad's Premier Engineering Institution</p>
+<a href="#admission" class="btn">Apply Now</a>
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2 class="section-title">About Us</h2>
+
+<div class="about fade">
+
+<img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=900&q=80">
+
+<div class="about-text">
+
+<h3>Excellence in Engineering Education</h3>
+
+<p>
+ACE Engineering College Hyderabad is dedicated to academic excellence,
+innovation, research, and career development. The institution provides
+modern laboratories, experienced faculty, industry partnerships,
+and excellent placement opportunities.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- BRANCHES -->
+
+<section id="branches">
+
+<h2 class="section-title">Branches</h2>
+
+<div class="branch-grid">
+
+<div class="branch">
+<h3>CSE</h3>
+<p>Computer Science Engineering</p>
+</div>
+
+<div class="branch">
+<h3>AI & ML</h3>
+<p>Artificial Intelligence & Machine Learning</p>
+</div>
+
+<div class="branch">
+<h3>ECE</h3>
+<p>Electronics & Communication Engineering</p>
+</div>
+
+<div class="branch">
+<h3>EEE</h3>
+<p>Electrical Engineering</p>
+</div>
+
+<div class="branch">
+<h3>Mechanical</h3>
+<p>Mechanical Engineering</p>
+</div>
+
+<div class="branch">
+<h3>Civil</h3>
+<p>Civil Engineering</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- PLACEMENTS -->
+
+<section id="placements">
+
+<h2 class="section-title">Placements</h2>
+
+<div class="placements">
+
+<div class="place-card">
+<h3>95%</h3>
+<p>Placement Rate</p>
+</div>
+
+<div class="place-card">
+<h3>18 LPA</h3>
+<p>Highest Package</p>
+</div>
+
+<div class="place-card">
+<h3>500+</h3>
+<p>Recruiters</p>
+</div>
+
+<div class="place-card">
+<h3>Top Companies</h3>
+<p>TCS, Infosys, Wipro, Accenture</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section id="gallery">
+
+<h2 class="section-title">Campus Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=900&q=80">
+
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80">
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80">
+
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80">
+
+</div>
+
+</section>
+
+<!-- ADMISSION -->
+
+<section id="admission">
+
+<h2 class="section-title">Admission Form</h2>
+
+<div class="form-box">
+
+<form id="admissionForm">
+
+<input type="text" placeholder="Student Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="tel" placeholder="Mobile Number" required>
+
+<input type="text" placeholder="Course Interested" required>
+
+<button type="submit">Submit Application</button>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2 class="section-title">Contact Us</h2>
+
+<div class="contact-details">
+
+<p><strong>Address:</strong> ACE Engineering College, Hyderabad, Telangana</p>
+
+<p><strong>Email:</strong> admissions@aceec.ac.in</p>
+
+<p><strong>Phone:</strong> +91 9876543210</p>
+
+</div>
+
+<div class="form-box">
+
+<form id="contactForm">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea rows="5" placeholder="Your Message" required></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 ACE Engineering College Hyderabad | All Rights Reserved
+
+</footer>
+
+<script>
+
+// Admission Form Working
+
+document.getElementById("admissionForm").addEventListener("submit",function(e){
+
+e.preventDefault();
+
+alert("Application Submitted Successfully!");
+
+this.reset();
+
+});
+
+// Contact Form Working
+
+document.getElementById("contactForm").addEventListener("submit",function(e){
+
+e.preventDefault();
+
+alert("Message Sent Successfully!");
+
+this.reset();
+
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GRIET - Interactive Website</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#fffdf2;
+color:#333;
+overflow-x:hidden;
+}
+
+/* Navbar */
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(255,255,255,0.95);
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+box-shadow:0 2px 15px rgba(0,0,0,0.1);
+z-index:1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo-circle{
+width:50px;
+height:50px;
+border-radius:50%;
+background:linear-gradient(135deg,#ffd54f,#ff80ab);
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:22px;
+font-weight:bold;
+color:white;
+}
+
+.logo h2{
+color:#ff4f8b;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav ul li a{
+text-decoration:none;
+font-weight:600;
+color:#444;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#ff4f8b;
+}
+
+/* Hero */
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:
+linear-gradient(rgba(255,255,255,.7),rgba(255,255,255,.7)),
+url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+}
+
+.hero-content{
+animation:fadeUp 1.5s ease;
+}
+
+.hero h1{
+font-size:60px;
+color:#ff4f8b;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:22px;
+margin-bottom:25px;
+}
+
+.btn{
+padding:14px 30px;
+background:linear-gradient(135deg,#ffd54f,#ff80ab);
+border:none;
+border-radius:30px;
+font-size:18px;
+font-weight:600;
+cursor:pointer;
+color:white;
+transition:.4s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+}
+
+/* Sections */
+section{
+padding:90px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:40px;
+color:#ff4f8b;
+margin-bottom:40px;
+}
+
+.about{
+background:#fff9d6;
+border-radius:20px;
+padding:40px;
+line-height:1.8;
+text-align:center;
+}
+
+/* Cards */
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+color:#ff4f8b;
+margin-bottom:10px;
+}
+
+/* Placement */
+.placement{
+background:#fff7e6;
+border-radius:20px;
+padding:40px;
+text-align:center;
+}
+
+.stats{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:25px;
+margin-top:25px;
+}
+
+.stat{
+background:white;
+padding:20px;
+border-radius:15px;
+width:200px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.stat h2{
+color:#ff4f8b;
+}
+
+/* Gallery */
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:20px;
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* Contact */
+.contact{
+background:#fff9d6;
+border-radius:20px;
+padding:40px;
+}
+
+form{
+max-width:600px;
+margin:auto;
+}
+
+input,textarea{
+width:100%;
+padding:15px;
+margin:10px 0;
+border:2px solid #ffd54f;
+border-radius:10px;
+outline:none;
+}
+
+textarea{
+height:120px;
+resize:none;
+}
+
+footer{
+background:#ff80ab;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:38px;
+}
+
+nav{
+flex-direction:column;
+gap:10px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">
+<div class="logo-circle">G</div>
+<h2>GRIET</h2>
+</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#branches">Branches</a></li>
+<li><a href="#placements">Placements</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero" id="home">
+<div class="hero-content">
+<h1>GRIET</h1>
+<p>Empowering Future Engineers & Innovators</p>
+<button class="btn" onclick="scrollToSection()">Explore Campus</button>
+</div>
+</section>
+
+<section id="about">
+<h2 class="section-title">About Us</h2>
+
+<div class="about">
+<p>
+Gokaraju Rangaraju Institute of Engineering and Technology (GRIET)
+is one of the leading engineering institutions in Hyderabad.
+The institute is known for academic excellence, innovation,
+research, placements, and modern infrastructure.
+</p>
+</div>
+</section>
+
+<section id="branches">
+<h2 class="section-title">Branches</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>CSE</h3>
+<p>Computer Science & Engineering</p>
+</div>
+
+<div class="card">
+<h3>AI & ML</h3>
+<p>Artificial Intelligence and Machine Learning</p>
+</div>
+
+<div class="card">
+<h3>ECE</h3>
+<p>Electronics & Communication Engineering</p>
+</div>
+
+<div class="card">
+<h3>EEE</h3>
+<p>Electrical & Electronics Engineering</p>
+</div>
+
+<div class="card">
+<h3>MECH</h3>
+<p>Mechanical Engineering</p>
+</div>
+
+<div class="card">
+<h3>CIVIL</h3>
+<p>Civil Engineering</p>
+</div>
+
+</div>
+</section>
+
+<section id="placements">
+<h2 class="section-title">Placements</h2>
+
+<div class="placement">
+
+<h3>Outstanding Placement Records</h3>
+
+<div class="stats">
+
+<div class="stat">
+<h2>95%</h2>
+<p>Placement Rate</p>
+</div>
+
+<div class="stat">
+<h2>?44 LPA</h2>
+<p>Highest Package</p>
+</div>
+
+<div class="stat">
+<h2>300+</h2>
+<p>Recruiters</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section id="gallery">
+<h2 class="section-title">Campus Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=900&q=80">
+
+<img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=900&q=80">
+
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=80">
+
+</div>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Contact Us</h2>
+
+<div class="contact">
+
+<form onsubmit="sendMessage(event)">
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea placeholder="Your Message" required></textarea>
+
+<button class="btn" type="submit">Send Message</button>
+
+</form>
+
+</div>
+</section>
+
+<footer>
+© 2026 GRIET | Designed with Light Yellow & Pink Theme
+</footer>
+
+<script>
+function scrollToSection(){
+document.getElementById('about').scrollIntoView({
+behavior:'smooth'
+});
+}
+
+function sendMessage(e){
+e.preventDefault();
+alert("? Thank You! Your message has been sent successfully.");
+e.target.reset();
+}
+</script>
+
+</body>
+</html>

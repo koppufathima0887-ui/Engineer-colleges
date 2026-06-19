@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ISL Islamia Engineering College</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#ffffff;
+color:#333;
+}
+
+:root{
+--primary:#9c88ff;
+--secondary:#f3eeff;
+--dark:#4b3fa7;
+}
+
+/* Header */
+
+header{
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+font-size:22px;
+font-weight:700;
+color:var(--dark);
+}
+
+.logo svg{
+width:50px;
+height:50px;
+}
+
+.nav-links{
+display:flex;
+gap:25px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#333;
+font-weight:500;
+transition:.3s;
+}
+
+.nav-links a:hover{
+color:var(--primary);
+}
+
+/* Hero */
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(to right,#ffffff,#f3eeff);
+padding:120px 20px;
+}
+
+.hero-content{
+animation:fadeIn 2s ease;
+}
+
+.hero h1{
+font-size:55px;
+color:var(--dark);
+}
+
+.hero p{
+font-size:18px;
+margin:20px 0;
+}
+
+.btn{
+padding:14px 30px;
+background:var(--primary);
+color:white;
+text-decoration:none;
+border-radius:30px;
+display:inline-block;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+}
+
+/* Sections */
+
+section{
+padding:80px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:38px;
+margin-bottom:50px;
+color:var(--dark);
+}
+
+/* About */
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.about-text p{
+line-height:1.8;
+}
+
+/* Branches */
+
+.branch-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.branch-card{
+background:var(--secondary);
+padding:30px;
+border-radius:15px;
+text-align:center;
+transition:.4s;
+}
+
+.branch-card:hover{
+transform:translateY(-10px);
+}
+
+/* Admission Form */
+
+.form-box{
+max-width:700px;
+margin:auto;
+background:#f9f7ff;
+padding:30px;
+border-radius:20px;
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea{
+width:100%;
+padding:14px;
+margin:10px 0;
+border:1px solid #ddd;
+border-radius:10px;
+}
+
+.form-box button{
+background:var(--primary);
+color:white;
+border:none;
+padding:14px 30px;
+border-radius:30px;
+cursor:pointer;
+}
+
+/* Gallery */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:15px;
+transition:.5s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* Placements */
+
+.placement-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.place-card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+/* Contact */
+
+.contact{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+}
+
+.contact-info{
+background:#f3eeff;
+padding:30px;
+border-radius:20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+width:100%;
+padding:14px;
+margin:10px 0;
+border:1px solid #ddd;
+border-radius:10px;
+}
+
+.contact-form button{
+background:var(--primary);
+color:white;
+border:none;
+padding:14px 30px;
+border-radius:30px;
+cursor:pointer;
+}
+
+/* Footer */
+
+footer{
+background:var(--dark);
+color:white;
+text-align:center;
+padding:25px;
+}
+
+/* Animation */
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.fade{
+animation:fadeIn 1.5s ease;
+}
+
+@media(max-width:768px){
+
+.about,
+.contact{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:36px;
+}
+
+.nav-links{
+display:none;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<header>
+<div class="navbar">
+
+<div class="logo">
+
+<svg viewBox="0 0 100 100">
+<circle cx="50" cy="50" r="45" fill="#9c88ff"/>
+<text x="50%" y="55%" text-anchor="middle"
+fill="white" font-size="32" font-weight="bold">ISL</text>
+</svg>
+
+ISL College
+</div>
+
+<div class="nav-links">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#branches">Branches</a>
+<a href="#admission">Admission</a>
+<a href="#gallery">Gallery</a>
+<a href="#placements">Placements</a>
+<a href="#contact">Contact</a>
+</div>
+
+</div>
+</header>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+<div class="hero-content">
+<h1>ISL Islamia Engineering College</h1>
+<p>Empowering Future Engineers with Knowledge, Innovation & Excellence.</p>
+<a href="#admission" class="btn">Apply Now</a>
+</div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2 class="section-title">About Us</h2>
+
+<div class="about fade">
+
+<img src="https://images.unsplash.com/photo-1562774053-701939374585?w=1200" alt="College">
+
+<div class="about-text">
+<p>
+ISL Islamia Engineering College is dedicated to providing quality technical education,
+research opportunities, and industry-focused learning experiences. Our campus fosters
+innovation, creativity, and leadership skills among students.
+</p>
+
+<p>
+The college offers modern infrastructure, experienced faculty members,
+advanced laboratories, and strong placement support.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- BRANCHES -->
+
+<section id="branches">
+
+<h2 class="section-title">Engineering Branches</h2>
+
+<div class="branch-grid">
+
+<div class="branch-card">
+<h3>Computer Science Engineering</h3>
+</div>
+
+<div class="branch-card">
+<h3>Artificial Intelligence & Data Science</h3>
+</div>
+
+<div class="branch-card">
+<h3>Electronics & Communication</h3>
+</div>
+
+<div class="branch-card">
+<h3>Electrical Engineering</h3>
+</div>
+
+<div class="branch-card">
+<h3>Mechanical Engineering</h3>
+</div>
+
+<div class="branch-card">
+<h3>Civil Engineering</h3>
+</div>
+
+</div>
+
+</section>
+
+<!-- ADMISSION -->
+
+<section id="admission">
+
+<h2 class="section-title">Admission Application</h2>
+
+<div class="form-box">
+
+<form id="admissionForm">
+
+<input type="text" placeholder="Student Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="tel" placeholder="Mobile Number" required>
+
+<select required>
+<option>Select Branch</option>
+<option>CSE</option>
+<option>AI & DS</option>
+<option>ECE</option>
+<option>EEE</option>
+<option>MECH</option>
+<option>CIVIL</option>
+</select>
+
+<textarea rows="5" placeholder="Additional Information"></textarea>
+
+<button type="submit">Submit Application</button>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section id="gallery">
+
+<h2 class="section-title">Campus Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=1200">
+
+<img src="https://images.unsplash.com/photo-1564981797816-1043664bf78d?w=1200">
+
+<img src="https://images.unsplash.com/photo-1519452575417-564c1401ecc0?w=1200">
+
+<img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=1200">
+
+<img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=1200">
+
+</div>
+
+</section>
+
+<!-- PLACEMENTS -->
+
+<section id="placements">
+
+<h2 class="section-title">Placements</h2>
+
+<div class="placement-grid">
+
+<div class="place-card">
+<h3>95%</h3>
+<p>Placement Rate</p>
+</div>
+
+<div class="place-card">
+<h3>250+</h3>
+<p>Recruiting Companies</p>
+</div>
+
+<div class="place-card">
+<h3>?12 LPA</h3>
+<p>Highest Package</p>
+</div>
+
+<div class="place-card">
+<h3>?5 LPA</h3>
+<p>Average Package</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2 class="section-title">Contact Us</h2>
+
+<div class="contact">
+
+<div class="contact-info">
+
+<h3>College Address</h3>
+
+<p>
+ISL Islamia Engineering College<br>
+Bandlaguda, Hyderabad,<br>
+Telangana, India
+</p>
+
+<br>
+
+<h3>Email</h3>
+<p>info@islcollege.edu.in</p>
+
+<br>
+
+<h3>Phone</h3>
+<p>+91 9876543210</p>
+
+</div>
+
+<div class="contact-form">
+
+<form id="contactForm">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea rows="6" placeholder="Your Message" required></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 ISL Islamia Engineering College | All Rights Reserved
+</footer>
+
+<script>
+
+// Admission Form
+
+document.getElementById("admissionForm")
+.addEventListener("submit",function(e){
+
+e.preventDefault();
+
+alert("Application Submitted Successfully!");
+
+this.reset();
+
+});
+
+// Contact Form
+
+document.getElementById("contactForm")
+.addEventListener("submit",function(e){
+
+e.preventDefault();
+
+alert("Message Sent Successfully!");
+
+this.reset();
+
+});
+
+</script>
+
+</body>
+</html>

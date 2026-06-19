@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Future Tech Engineering College</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#fff4fa;
+overflow-x:hidden;
+}
+
+/* Animated Background */
+
+body::before{
+content:'';
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:
+linear-gradient(rgba(10,20,70,.85),rgba(255,182,193,.4)),
+url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1600');
+background-size:cover;
+background-position:center;
+z-index:-2;
+}
+
+body::after{
+content:'';
+position:fixed;
+width:300%;
+height:300%;
+background:
+radial-gradient(circle,#ff69b4 2px,transparent 3px);
+background-size:80px 80px;
+animation:moveBg 25s linear infinite;
+opacity:.15;
+z-index:-1;
+}
+
+@keyframes moveBg{
+0%{transform:translate(0,0);}
+100%{transform:translate(-400px,-400px);}
+}
+
+/* Navbar */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(10,20,70,.95);
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+box-shadow:0 5px 20px rgba(0,0,0,.2);
+}
+
+.logo{
+display:flex;
+align-items:center;
+color:white;
+font-size:24px;
+font-weight:700;
+}
+
+.logo svg{
+margin-right:10px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:.4s;
+}
+
+nav ul li a:hover{
+color:#ffb6c1;
+}
+
+/* Hero */
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+color:white;
+}
+
+.hero-content{
+animation:fadeIn 2s;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:15px;
+text-shadow:0 0 20px pink;
+}
+
+.hero p{
+font-size:22px;
+margin-bottom:30px;
+}
+
+.btn{
+padding:15px 35px;
+background:#ff69b4;
+color:white;
+border:none;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+cursor:pointer;
+transition:.4s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+box-shadow:0 0 25px #ff69b4;
+}
+
+section{
+padding:90px 10%;
+}
+
+.title{
+text-align:center;
+font-size:40px;
+color:#081b5c;
+margin-bottom:40px;
+}
+
+/* About */
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+transition:.5s;
+}
+
+.about img:hover{
+transform:rotateY(10deg) scale(1.05);
+}
+
+.about-text{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+/* Cards */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:20px;
+text-align:center;
+transition:.5s;
+position:relative;
+overflow:hidden;
+}
+
+.card::before{
+content:'';
+position:absolute;
+top:-100%;
+left:-100%;
+width:250%;
+height:250%;
+background:linear-gradient(
+45deg,
+transparent,
+rgba(255,255,255,.8),
+transparent
+);
+transform:rotate(45deg);
+transition:1s;
+}
+
+.card:hover::before{
+top:100%;
+left:100%;
+}
+
+.card:hover{
+transform:translateY(-10px) rotateX(8deg);
+box-shadow:0 20px 40px rgba(0,0,0,.2);
+}
+
+/* Forms */
+
+form{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+input,textarea{
+width:100%;
+padding:14px;
+margin:10px 0;
+border:2px solid #ddd;
+border-radius:10px;
+outline:none;
+}
+
+button{
+background:#081b5c;
+color:white;
+padding:14px 25px;
+border:none;
+border-radius:30px;
+cursor:pointer;
+font-weight:bold;
+}
+
+button:hover{
+background:#ff69b4;
+}
+
+/* Gallery */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:20px;
+transition:.5s;
+}
+
+.gallery img:hover{
+transform:scale(1.08);
+}
+
+/* Contact */
+
+.contact-box{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+}
+
+.contact-info{
+background:white;
+padding:30px;
+border-radius:20px;
+}
+
+.contact-info h3{
+color:#081b5c;
+margin-bottom:15px;
+}
+
+/* Footer */
+
+footer{
+background:#081b5c;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+/* WhatsApp */
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 18px;
+border-radius:50%;
+font-size:25px;
+text-decoration:none;
+box-shadow:0 0 20px rgba(0,0,0,.3);
+}
+
+/* Popup */
+
+.popup{
+position:fixed;
+top:20px;
+right:-400px;
+background:#28a745;
+color:white;
+padding:15px 25px;
+border-radius:10px;
+transition:.5s;
+z-index:9999;
+}
+
+.popup.show{
+right:20px;
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(50px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+@media(max-width:768px){
+
+.about,
+.contact-box{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="popup" id="popup">
+Message Sent Successfully!
+</div>
+
+<nav>
+
+<div class="logo">
+
+<svg width="45" height="45" viewBox="0 0 100 100">
+<circle cx="50" cy="50" r="45" fill="#ff69b4"/>
+<text x="50%" y="55%" text-anchor="middle"
+fill="navy" font-size="40" font-weight="bold">F</text>
+</svg>
+
+Future Tech
+
+</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#branches">Branches</a></li>
+<li><a href="#admission">Admission</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#placements">Placements</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<section class="hero" id="home">
+<div class="hero-content">
+<h1>Future Tech Engineering College</h1>
+<p>Empowering Innovation • Building Careers • Shaping Futures</p>
+<a href="#admission" class="btn">Apply Now</a>
+</div>
+</section>
+
+<section id="about">
+<h2 class="title">About Us</h2>
+
+<div class="about">
+
+<img src="https://images.unsplash.com/photo-1562774053-701939374585?w=1200">
+
+<div class="about-text">
+<h3>Welcome to Future Tech Engineering College</h3>
+<br>
+<p>
+Future Tech Engineering College provides world-class education,
+advanced laboratories, experienced faculty, innovation centers,
+and industry-focused learning to prepare students for successful careers.
+</p>
+</div>
+
+</div>
+</section>
+
+<section id="branches">
+<h2 class="title">Branches</h2>
+
+<div class="grid">
+
+<div class="card">Computer Science Engineering</div>
+<div class="card">Artificial Intelligence & ML</div>
+<div class="card">Data Science</div>
+<div class="card">Cyber Security</div>
+<div class="card">Electronics & Communication</div>
+<div class="card">Mechanical Engineering</div>
+
+</div>
+</section>
+
+<section id="admission">
+<h2 class="title">Admission Form</h2>
+
+<form id="admissionForm">
+
+<input type="text" placeholder="Student Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="tel" placeholder="Mobile Number" required>
+
+<textarea rows="5" placeholder="Course Interested"></textarea>
+
+<button type="submit">Submit Application</button>
+
+</form>
+
+</section>
+
+<section id="gallery">
+
+<h2 class="title">Campus Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f">
+<img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94">
+<img src="https://images.unsplash.com/photo-1562774053-701939374585">
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7">
+
+</div>
+
+</section>
+
+<section id="placements">
+
+<h2 class="title">Placements</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>95% Placement Rate</h3>
+<p>Top Recruiters Visit Every Year</p>
+</div>
+
+<div class="card">
+<h3>?18 LPA Highest Package</h3>
+<p>Industry Ready Students</p>
+</div>
+
+<div class="card">
+<h3>500+ Offers</h3>
+<p>Leading Global Companies</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Contact Us</h2>
+
+<div class="contact-box">
+
+<div class="contact-info">
+
+<h3>Location</h3>
+<p>Future Tech Engineering College, Innovation City, Hyderabad</p>
+
+<br>
+
+<h3>Email</h3>
+<p>admissions@futuretech.edu</p>
+
+<br>
+
+<a class="btn"
+href="mailto:admissions@futuretech.edu">
+Email Us
+</a>
+
+</div>
+
+<form id="contactForm">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea rows="5" placeholder="Your Message" required></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Future Tech Engineering College. All Rights Reserved.
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/919999999999"
+target="_blank">??</a>
+
+<script>
+
+function showPopup(message){
+
+let popup=document.getElementById("popup");
+
+popup.innerHTML=message;
+
+popup.classList.add("show");
+
+setTimeout(()=>{
+popup.classList.remove("show");
+},3000);
+
+}
+
+/* Admission Form */
+
+document.getElementById("admissionForm")
+.addEventListener("submit",function(e){
+
+e.preventDefault();
+
+showPopup("Application Submitted Successfully!");
+
+this.reset();
+
+});
+
+/* Contact Form */
+
+document.getElementById("contactForm")
+.addEventListener("submit",function(e){
+
+e.preventDefault();
+
+showPopup("Message Sent Successfully!");
+
+this.reset();
+
+});
+
+/* Scroll Animation */
+
+const cards=document.querySelectorAll('.card');
+
+window.addEventListener('scroll',()=>{
+
+cards.forEach(card=>{
+
+const pos=card.getBoundingClientRect().top;
+
+if(pos<window.innerHeight-100){
+
+card.style.opacity="1";
+card.style.transform="translateY(0)";
+
+}
+
+});
+
+});
+
+</script>
+
+</body>
+</html>

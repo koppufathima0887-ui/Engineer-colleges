@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GNITS - G. Narayanamma Institute of Technology & Science</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#ff5ec4,#5ea8ff);
+overflow-x:hidden;
+color:white;
+}
+
+/* 3D Background */
+
+.bg-animation{
+position:fixed;
+width:100%;
+height:100%;
+z-index:-1;
+overflow:hidden;
+}
+
+.cube{
+position:absolute;
+width:70px;
+height:70px;
+border:2px solid rgba(255,255,255,0.3);
+transform-style:preserve-3d;
+animation:rotateCube 12s linear infinite;
+}
+
+.cube:nth-child(1){
+top:10%;
+left:10%;
+}
+
+.cube:nth-child(2){
+top:60%;
+left:80%;
+}
+
+.cube:nth-child(3){
+top:80%;
+left:20%;
+}
+
+@keyframes rotateCube{
+0%{
+transform:rotateX(0deg) rotateY(0deg);
+}
+100%{
+transform:rotateX(360deg) rotateY(360deg);
+}
+}
+
+/* Navbar */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(0,0,0,0.3);
+backdrop-filter:blur(10px);
+padding:15px 50px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:999;
+}
+
+.logo{
+font-size:32px;
+font-weight:800;
+letter-spacing:3px;
+color:white;
+text-shadow:0 0 20px #fff;
+animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{
+text-shadow:0 0 10px white;
+}
+to{
+text-shadow:0 0 30px #ffea00;
+}
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:20px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:600;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#ffe600;
+}
+
+/* Hero */
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-content h1{
+font-size:4rem;
+margin-bottom:20px;
+text-shadow:0 0 20px white;
+}
+
+.hero-content p{
+font-size:1.2rem;
+max-width:800px;
+margin:auto;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:14px 35px;
+background:white;
+color:#ff4fc0;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+transition:.4s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+}
+
+/* Sections */
+
+section{
+padding:90px 10%;
+}
+
+.section-title{
+text-align:center;
+font-size:2.8rem;
+margin-bottom:40px;
+}
+
+/* Cards */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+
+.card{
+background:rgba(255,255,255,0.15);
+padding:25px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+margin-bottom:15px;
+}
+
+/* Forms */
+
+form{
+background:rgba(255,255,255,0.15);
+padding:30px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+}
+
+input,select,textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:none;
+border-radius:10px;
+outline:none;
+}
+
+button{
+background:#fff;
+color:#ff4fc0;
+border:none;
+padding:12px 25px;
+border-radius:30px;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+/* Gallery */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:20px;
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:30px;
+background:rgba(0,0,0,0.3);
+margin-top:50px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="bg-animation">
+<div class="cube"></div>
+<div class="cube"></div>
+<div class="cube"></div>
+</div>
+
+<nav>
+<div class="logo">GNITS</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#placements">Placements</a></li>
+<li><a href="#admission">Admissions</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+<div class="hero-content">
+<h1>G. Narayanamma Institute of Technology & Science</h1>
+<p>
+Empowering Women Through Excellence in Engineering, Innovation,
+Research and Leadership. One of Hyderabad's leading engineering institutions.
+</p>
+
+<a href="#admission" class="btn">Apply Admission</a>
+</div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+<h2 class="section-title">About GNITS</h2>
+
+<div class="cards">
+<div class="card">
+<h3>Established</h3>
+<p>
+GNITS was established to provide quality technical education
+for women and is affiliated with JNTUH.
+</p>
+</div>
+
+<div class="card">
+<h3>Academics</h3>
+<p>
+Offers B.Tech, M.Tech and advanced programs with highly qualified faculty and modern laboratories.
+</p>
+</div>
+
+<div class="card">
+<h3>Infrastructure</h3>
+<p>
+Smart classrooms, innovation centers, digital library,
+hostels, sports facilities and advanced research labs.
+</p>
+</div>
+</div>
+
+</section>
+
+<!-- PLACEMENTS -->
+
+<section id="placements">
+<h2 class="section-title">Placement Highlights</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Top Recruiters</h3>
+<p>
+Microsoft, Amazon, Infosys, Deloitte,
+Accenture, TCS, Cognizant and many more.
+</p>
+</div>
+
+<div class="card">
+<h3>Highest Package</h3>
+<p>
+Students receive excellent placement opportunities with competitive salary packages.
+</p>
+</div>
+
+<div class="card">
+<h3>Training</h3>
+<p>
+Dedicated placement training, coding practice,
+aptitude sessions and mock interviews.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- CAMPUS -->
+
+<section>
+<h2 class="section-title">Campus Selection</h2>
+
+<form>
+<select>
+<option>Select Department</option>
+<option>CSE</option>
+<option>AI & DS</option>
+<option>ECE</option>
+<option>EEE</option>
+<option>IT</option>
+<option>Mechanical</option>
+</select>
+
+<select>
+<option>Select Program</option>
+<option>B.Tech</option>
+<option>M.Tech</option>
+</select>
+
+<button type="button" onclick="alert('Campus Selected Successfully!')">
+Select Campus
+</button>
+</form>
+</section>
+
+<!-- ADMISSION -->
+
+<section id="admission">
+<h2 class="section-title">Admission Form</h2>
+
+<form onsubmit="submitAdmission(event)">
+
+<input type="text" placeholder="Student Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="tel" placeholder="Mobile Number" required>
+
+<select required>
+<option>Select Branch</option>
+<option>CSE</option>
+<option>AI & DS</option>
+<option>ECE</option>
+<option>EEE</option>
+<option>IT</option>
+</select>
+
+<button type="submit">Submit Admission Form</button>
+
+</form>
+</section>
+
+<!-- GALLERY -->
+
+<section id="gallery">
+<h2 class="section-title">Campus Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1200&q=80">
+
+<img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1200&q=80">
+
+<img src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&w=1200&q=80">
+
+<img src="https://images.unsplash.com/photo-1564981797816-1043664bf78d?auto=format&fit=crop&w=1200&q=80">
+
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=80">
+
+</div>
+</section>
+
+<!-- LOCATION -->
+
+<section>
+<h2 class="section-title">Location & Address</h2>
+
+<div class="card">
+<h3>Campus Address</h3>
+
+<p>
+G. Narayanamma Institute of Technology & Science (For Women)<br><br>
+
+Shaikpet, Hyderabad,<br>
+Telangana - 500104<br><br>
+
+Phone: +91 40 23565648<br>
+Email: principal@gnits.ac.in
+</p>
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+<h2 class="section-title">Contact Us</h2>
+
+<form onsubmit="submitContact(event)">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea rows="5" placeholder="Your Message" required></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+</section>
+
+<footer>
+
+<h3>GNITS</h3>
+
+<p>
+Empowering Future Engineers Through Innovation & Excellence.
+</p>
+
+</footer>
+
+<script>
+
+function submitAdmission(e){
+e.preventDefault();
+alert("Admission Form Submitted Successfully!");
+}
+
+function submitContact(e){
+e.preventDefault();
+alert("Message Sent Successfully!");
+}
+
+</script>
+
+</body>
+</html>
